@@ -1,0 +1,16 @@
+/*
+Theme Name: ISH Verpakkingen
+Theme URI: https://ish-verpakkingen.be/
+Author: ISH Verpakkingen
+Description: Custom, lightweight WooCommerce theme for ISH Verpakkingen, horeca packaging wholesale. Tiered box pricing, excl./incl. btw switch, B2B checkout, attribute filters, mega menu and NL/FR/EN ready. No page builder.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.9
+Requires PHP: 8.0
+WC requires at least: 8.5
+WC tested up to: 10.4
+License: Proprietary
+Text Domain: ish
+Domain Path: /languages
+*/
+/* The real styles live in assets/css/main.css (enqueued by functions.php). */

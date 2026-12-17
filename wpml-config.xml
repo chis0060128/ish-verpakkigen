@@ -1,0 +1,21 @@
+<wpml-config>
+	<custom-fields>
+		<custom-field action="copy">_ish_units</custom-field>
+		<custom-field action="copy">_ish_tiers</custom-field>
+		<custom-field action="copy">_ish_no_tiers</custom-field>
+		<custom-field action="translate">_ish_badge</custom-field>
+		<custom-field action="translate">_ish_faq</custom-field>
+	</custom-fields>
+	<custom-term-fields>
+		<custom-term-field action="copy">ish_promo_image</custom-term-field>
+		<custom-term-field action="translate">ish_promo_title</custom-term-field>
+		<custom-term-field action="copy">ish_promo_link</custom-term-field>
+		<custom-term-field action="copy">ish_sector_image</custom-term-field>
+		<custom-term-field action="translate">ish_bottom_content</custom-term-field>
+		<custom-term-field action="translate">ish_faq</custom-term-field>
+		<custom-term-field action="translate">ish_seo_title</custom-term-field>
+	</custom-term-fields>
+	<taxonomies>
+		<taxonomy translate="1">ish_sector</taxonomy>
+	</taxonomies>
+</wpml-config>

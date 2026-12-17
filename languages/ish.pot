@@ -1,0 +1,1618 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ISH Verpakkingen 1.0.0\n"
+"POT-Creation-Date: 2026-12-17 06:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ish\n"
+
+#: search.php:13 woocommerce/archive-product.php:20
+#, php-format
+msgid "Search results for “%s”"
+msgstr ""
+
+#: search.php:25
+msgid "Nothing found. Try another word or browse the categories."
+msgstr ""
+
+#: index.php:13
+msgid "News"
+msgstr ""
+
+#: index.php:33
+msgid "Nothing found."
+msgstr ""
+
+#: footer.php:37 inc/b2b-checkout.php:251
+msgid "VAT"
+msgstr ""
+
+#: footer.php:54
+msgid "Products"
+msgstr ""
+
+#: footer.php:69
+msgid "By business"
+msgstr ""
+
+#: footer.php:80 header.php:36
+msgid "Customer service"
+msgstr ""
+
+#: footer.php:93
+msgid "About ISH"
+msgstr ""
+
+#: footer.php:104
+msgid "Best price guarantee"
+msgstr ""
+
+#: 404.php:12
+msgid "This page does not exist (anymore)"
+msgstr ""
+
+#: 404.php:13
+msgid "Search for a product or pick a category below."
+msgstr ""
+
+#: searchform.php:12
+msgid "Search products"
+msgstr ""
+
+#: searchform.php:13
+msgid "Search by product or size, e.g. coffee cup 8 oz"
+msgstr ""
+
+#: searchform.php:17
+msgid "Search"
+msgstr ""
+
+#: header.php:20
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:44
+msgid "Language"
+msgstr ""
+
+#: header.php:60
+msgid "Best price"
+msgstr ""
+
+#: header.php:60
+msgid "guaranteed"
+msgstr ""
+
+#: header.php:63 inc/setup.php:139
+msgid "My account"
+msgstr ""
+
+#: header.php:63
+msgid "Log in"
+msgstr ""
+
+#: header.php:68
+msgid "Main menu"
+msgstr ""
+
+#: header.php:71
+msgid "All categories"
+msgstr ""
+
+#: header.php:73 inc/customizer.php:102 inc/helpers.php:129
+msgid "Shop by business"
+msgstr ""
+
+#: header.php:91
+msgid "Menu"
+msgstr ""
+
+#: woocommerce/archive-product.php:72
+msgid "Sub-categories"
+msgstr ""
+
+#: woocommerce/archive-product.php:81 template-parts/home/categories.php:26
+#: inc/mega-menu.php:186
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/archive-product.php:94 inc/filters.php:175
+msgid "Filter"
+msgstr ""
+
+#: woocommerce/archive-product.php:124
+#, php-format
+msgid "Questions about %s"
+msgstr ""
+
+#: template-parts/help.php:19 inc/term-meta.php:35
+msgid "Frequently asked questions"
+msgstr ""
+
+#: template-parts/home/why.php:15
+msgid "Why ISH?"
+msgstr ""
+
+#: template-parts/home/helppay.php:16
+msgid "Payments processed by Mollie"
+msgstr ""
+
+#: template-parts/home/popular.php:68
+msgid "Popular"
+msgstr ""
+
+#: template-parts/home/popular.php:70
+msgid "Filter by category"
+msgstr ""
+
+#: template-parts/home/popular.php:71
+msgid "All"
+msgstr ""
+
+#: template-parts/home/usps.php:13
+msgid "Best price in BE & NL"
+msgstr ""
+
+#: template-parts/home/usps.php:13
+msgid "Cheaper elsewhere? We beat it"
+msgstr ""
+
+#: template-parts/home/usps.php:15
+#, php-format
+msgid "Volume discount up to −%s%%"
+msgstr ""
+
+#: template-parts/home/usps.php:15
+#, php-format
+msgid "From %d boxes per product"
+msgstr ""
+
+#: template-parts/home/usps.php:15 inc/helpers.php:137
+msgid "Wholesale prices per box"
+msgstr ""
+
+#: template-parts/home/usps.php:15
+msgid "No middleman"
+msgstr ""
+
+#: template-parts/home/usps.php:17
+#, php-format
+msgid "Free from %s excl. VAT"
+msgstr ""
+
+#: template-parts/home/usps.php:18
+msgid "Bancontact or bank transfer"
+msgstr ""
+
+#: template-parts/home/usps.php:18
+msgid "Secure payment via Mollie"
+msgstr ""
+
+#: template-parts/home/usps.php:21
+msgid "Why order from us"
+msgstr ""
+
+#: template-parts/home/sectors.php:20 inc/mega-menu.php:211
+msgid "All sectors"
+msgstr ""
+
+#: template-parts/home/hero.php:72
+#, php-format
+msgid "Banner %d"
+msgstr ""
+
+#: template-parts/home/hero.php:93 inc/woocommerce.php:188
+#: inc/vat-display.php:79
+msgid "from"
+msgstr ""
+
+#: template-parts/home/categories.php:18
+msgid "Range"
+msgstr ""
+
+#: template-parts/home/categories.php:18
+msgid "All products"
+msgstr ""
+
+#: template-parts/home/seo.php:28
+msgid "Popular searches"
+msgstr ""
+
+#: inc/customizer.php:18
+msgid "Red (holidays, deals)"
+msgstr ""
+
+#: inc/customizer.php:19
+msgid "Green (ISH)"
+msgstr ""
+
+#: inc/customizer.php:20
+msgid "Cream (light)"
+msgstr ""
+
+#: inc/customizer.php:22
+msgid "— none —"
+msgstr ""
+
+#: inc/customizer.php:35
+msgid "Prices, delivery & discounts"
+msgstr ""
+
+#: inc/customizer.php:37
+msgid "Free delivery from (€ excl. VAT)"
+msgstr ""
+
+#: inc/customizer.php:37
+msgid ""
+"Used by the “ISH delivery” shipping method, the top bar and the cart "
+"progress bar."
+msgstr ""
+
+#: inc/customizer.php:38
+msgid "Delivery cost below that amount (€ excl. VAT)"
+msgstr ""
+
+#: inc/customizer.php:39
+msgid "Delivery promise"
+msgstr ""
+
+#: inc/customizer.php:40
+msgid "Volume discount tiers"
+msgstr ""
+
+#: inc/customizer.php:40
+#, php-format
+msgid ""
+"Boxes:percent, comma separated. Example: 5:4, 10:8, 25:12 means 4% off from "
+"5 boxes, 8% from 10, 12% from 25. A product can override this on its edit "
+"screen. Leave empty to switch volume discounts off."
+msgstr ""
+
+#: inc/customizer.php:41
+msgid "Count boxes for the discount"
+msgstr ""
+
+#: inc/customizer.php:42
+msgid "Per product, all sizes together"
+msgstr ""
+
+#: inc/customizer.php:43
+msgid "Per size (each cart line on its own)"
+msgstr ""
+
+#: inc/customizer.php:45
+msgid "Show prices by default"
+msgstr ""
+
+#: inc/customizer.php:45
+msgid "Visitors can switch with the btw toggle in the header."
+msgstr ""
+
+#: inc/customizer.php:46
+msgid "Excl. VAT (business)"
+msgstr ""
+
+#: inc/customizer.php:47
+msgid "Incl. VAT (consumer)"
+msgstr ""
+
+#: inc/customizer.php:49
+msgid "Checkout: customer type selected by default"
+msgstr ""
+
+#: inc/customizer.php:50 inc/b2b-checkout.php:100 inc/b2b-checkout.php:292
+msgid "Business"
+msgstr ""
+
+#: inc/customizer.php:51 inc/b2b-checkout.php:101 inc/b2b-checkout.php:293
+msgid "Private person"
+msgstr ""
+
+#: inc/customizer.php:53
+msgid "Check VAT numbers with the EU VIES service"
+msgstr ""
+
+#: inc/customizer.php:53
+msgid ""
+"If VIES is down the order still goes through and a note is added to the "
+"order."
+msgstr ""
+
+#: inc/customizer.php:54
+msgid "Reverse-charge VAT for valid EU VAT numbers outside Belgium"
+msgstr ""
+
+#: inc/customizer.php:54
+msgid "Only switch this on after checking with your accountant."
+msgstr ""
+
+#: inc/customizer.php:58
+msgid "Company & contact details"
+msgstr ""
+
+#: inc/customizer.php:60
+msgid "Company name (schema, footer)"
+msgstr ""
+
+#: inc/customizer.php:61
+msgid "Phone"
+msgstr ""
+
+#: inc/customizer.php:62
+msgid "WhatsApp number (optional, digits only, e.g. 32471893898)"
+msgstr ""
+
+#: inc/customizer.php:63
+msgid "Email"
+msgstr ""
+
+#: inc/customizer.php:64
+msgid "Address (one line per row)"
+msgstr ""
+
+#: inc/customizer.php:65
+msgid "Your VAT number"
+msgstr ""
+
+#: inc/customizer.php:66
+msgid "Opening hours"
+msgstr ""
+
+#: inc/customizer.php:73
+msgid "Top bar"
+msgstr ""
+
+#: inc/customizer.php:74
+msgid ""
+"Short selling points above the header. {free} is replaced by your free-"
+"delivery amount. Leave a field empty to hide it."
+msgstr ""
+
+#: inc/customizer.php:76
+msgid "Selling point 1"
+msgstr ""
+
+#: inc/customizer.php:77
+msgid "Selling point 2"
+msgstr ""
+
+#: inc/customizer.php:78
+msgid "Selling point 3"
+msgstr ""
+
+#: inc/customizer.php:79
+msgid "Selling point 4"
+msgstr ""
+
+#: inc/customizer.php:83
+msgid "Mega menu (seasonal promo)"
+msgstr ""
+
+#: inc/customizer.php:84
+msgid ""
+"Shown in the “All categories” menu when a category has no promo of its own. "
+"Change it per sales season. Each product category can have its own promo "
+"image: Products > Categories > edit."
+msgstr ""
+
+#: inc/customizer.php:86 inc/customizer.php:124
+msgid "Colour"
+msgstr ""
+
+#: inc/customizer.php:87
+msgid "Product photo 1 (cut-out works best)"
+msgstr ""
+
+#: inc/customizer.php:88 inc/customizer.php:126
+msgid "Product photo 2"
+msgstr ""
+
+#: inc/customizer.php:89 inc/customizer.php:129
+msgid "Small label"
+msgstr ""
+
+#: inc/customizer.php:90
+msgid "Promo title"
+msgstr ""
+
+#: inc/customizer.php:91
+#, php-format
+msgid "Round badge (two parts split by |, e.g. up to|−12%)"
+msgstr ""
+
+#: inc/customizer.php:92 inc/customizer.php:132 inc/customizer.php:163
+msgid "Button text"
+msgstr ""
+
+#: inc/customizer.php:93
+msgid "Promo link"
+msgstr ""
+
+#: inc/customizer.php:97
+msgid "Homepage: sections"
+msgstr ""
+
+#: inc/customizer.php:98
+msgid "Switch homepage blocks on or off and set their titles."
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "Banner slider + promo tiles"
+msgstr ""
+
+#: inc/customizer.php:101
+msgid "Selling points strip"
+msgstr ""
+
+#: inc/customizer.php:103
+msgid "Shop by business: small label"
+msgstr ""
+
+#: inc/customizer.php:104
+msgid "Shop by business: title"
+msgstr ""
+
+#: inc/customizer.php:105
+msgid "Popular products"
+msgstr ""
+
+#: inc/customizer.php:106
+msgid "Popular products title"
+msgstr ""
+
+#: inc/customizer.php:106
+msgid ""
+"Shows products marked as featured (star in the product list), otherwise best"
+" sellers."
+msgstr ""
+
+#: inc/customizer.php:107
+msgid "Logo print + business account promos"
+msgstr ""
+
+#: inc/customizer.php:108
+msgid "Best price guarantee + reasons"
+msgstr ""
+
+#: inc/customizer.php:109
+msgid "Category tiles"
+msgstr ""
+
+#: inc/customizer.php:110
+msgid "Category tiles title"
+msgstr ""
+
+#: inc/customizer.php:111
+msgid "Category cards with sub-category links"
+msgstr ""
+
+#: inc/customizer.php:112
+msgid "Help + payment methods"
+msgstr ""
+
+#: inc/customizer.php:113
+msgid "SEO text at the bottom"
+msgstr ""
+
+#: inc/customizer.php:121
+#, php-format
+msgid "Homepage: banner %d"
+msgstr ""
+
+#: inc/customizer.php:122
+#, php-format
+msgid ""
+"Banners rotate when more than one has a title. Badge: three parts split by "
+"|, e.g. up to|12%|off. Use a wide photo (1400 × 700)."
+msgstr ""
+
+#: inc/customizer.php:122
+msgid "Leave the title empty to hide this banner."
+msgstr ""
+
+#: inc/customizer.php:125
+msgid "Product photo 1 (big, cut-out works best)"
+msgstr ""
+
+#: inc/customizer.php:127
+msgid "Product photo 3"
+msgstr ""
+
+#: inc/customizer.php:128
+msgid "Or: full background photo (replaces colour and product photos)"
+msgstr ""
+
+#: inc/customizer.php:130 inc/customizer.php:161
+msgid "Title"
+msgstr ""
+
+#: inc/customizer.php:131 inc/customizer.php:162
+msgid "Text"
+msgstr ""
+
+#: inc/customizer.php:133
+msgid "Button link"
+msgstr ""
+
+#: inc/customizer.php:134
+msgid "Round badge"
+msgstr ""
+
+#: inc/customizer.php:139
+msgid "Homepage: promo tiles"
+msgstr ""
+
+#: inc/customizer.php:140
+msgid ""
+"Each tile shows the lowest price of the chosen category, excl. or incl. VAT."
+msgstr ""
+
+#: inc/customizer.php:142
+msgid "Tile 1 category"
+msgstr ""
+
+#: inc/customizer.php:143
+msgid "Tile 1 product photo 1"
+msgstr ""
+
+#: inc/customizer.php:144
+msgid "Tile 1 product photo 2"
+msgstr ""
+
+#: inc/customizer.php:145
+msgid "Tile 1 label"
+msgstr ""
+
+#: inc/customizer.php:146
+msgid "Tile 1 title"
+msgstr ""
+
+#: inc/customizer.php:147
+msgid "Tile 1 corner badge (e.g. New)"
+msgstr ""
+
+#: inc/customizer.php:148
+msgid "Tile 1 link (empty: the category)"
+msgstr ""
+
+#: inc/customizer.php:149
+msgid "Tile 2 category"
+msgstr ""
+
+#: inc/customizer.php:150
+msgid "Tile 2 product photo 1"
+msgstr ""
+
+#: inc/customizer.php:151
+msgid "Tile 2 product photo 2"
+msgstr ""
+
+#: inc/customizer.php:152
+msgid "Tile 2 label"
+msgstr ""
+
+#: inc/customizer.php:153
+msgid "Tile 2 title"
+msgstr ""
+
+#: inc/customizer.php:154
+msgid "Tile 2 corner badge (e.g. New)"
+msgstr ""
+
+#: inc/customizer.php:155
+msgid "Tile 2 link (empty: the category)"
+msgstr ""
+
+#: inc/customizer.php:159
+msgid "Homepage: price guarantee & reasons"
+msgstr ""
+
+#: inc/customizer.php:164
+msgid "Button link (empty: price guarantee page)"
+msgstr ""
+
+#: inc/customizer.php:165
+msgid "Point 1 title"
+msgstr ""
+
+#: inc/customizer.php:166
+msgid "Point 1 text"
+msgstr ""
+
+#: inc/customizer.php:167
+msgid "Point 2 title"
+msgstr ""
+
+#: inc/customizer.php:168
+msgid "Point 2 text"
+msgstr ""
+
+#: inc/customizer.php:169
+msgid "Point 3 title"
+msgstr ""
+
+#: inc/customizer.php:170
+msgid "Point 3 text"
+msgstr ""
+
+#: inc/customizer.php:171
+msgid "Point 4 title"
+msgstr ""
+
+#: inc/customizer.php:172
+msgid "Point 4 text"
+msgstr ""
+
+#: inc/customizer.php:176
+msgid "Homepage: promos, help & SEO text"
+msgstr ""
+
+#: inc/customizer.php:178
+msgid "Logo print: label"
+msgstr ""
+
+#: inc/customizer.php:179
+msgid "Logo print: title"
+msgstr ""
+
+#: inc/customizer.php:180
+msgid "Logo print: text"
+msgstr ""
+
+#: inc/customizer.php:181
+msgid "Logo print: button"
+msgstr ""
+
+#: inc/customizer.php:182
+msgid "Logo print: link (empty: logo print page)"
+msgstr ""
+
+#: inc/customizer.php:183
+msgid "Logo print: product photo"
+msgstr ""
+
+#: inc/customizer.php:184
+msgid "Business account: label"
+msgstr ""
+
+#: inc/customizer.php:185
+msgid "Business account: title"
+msgstr ""
+
+#: inc/customizer.php:186
+msgid "Business account: point 1"
+msgstr ""
+
+#: inc/customizer.php:187
+msgid "Business account: point 2"
+msgstr ""
+
+#: inc/customizer.php:188
+msgid "Business account: point 3"
+msgstr ""
+
+#: inc/customizer.php:189
+msgid "Business account: button"
+msgstr ""
+
+#: inc/customizer.php:190
+msgid "Business account: link (empty: business page)"
+msgstr ""
+
+#: inc/customizer.php:191
+msgid "Help box: title"
+msgstr ""
+
+#: inc/customizer.php:192
+msgid "Help box: text"
+msgstr ""
+
+#: inc/customizer.php:193
+msgid "Payment box: title"
+msgstr ""
+
+#: inc/customizer.php:194
+msgid "Payment box: text"
+msgstr ""
+
+#: inc/customizer.php:195
+msgid "SEO text 1: title (H2)"
+msgstr ""
+
+#: inc/customizer.php:196
+msgid "SEO text 1 (basic HTML allowed)"
+msgstr ""
+
+#: inc/customizer.php:197
+msgid "SEO text 2: title (H2)"
+msgstr ""
+
+#: inc/customizer.php:198
+msgid "SEO text 2"
+msgstr ""
+
+#: inc/customizer.php:202
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer.php:204
+msgid "Newsletter title"
+msgstr ""
+
+#: inc/customizer.php:205
+msgid "Newsletter text"
+msgstr ""
+
+#: inc/customizer.php:206
+msgid ""
+"Newsletter form shortcode (MailPoet, Mailchimp…). Empty hides the form."
+msgstr ""
+
+#: inc/customizer.php:207
+msgid "Payment methods shown (comma separated)"
+msgstr ""
+
+#: inc/customizer.php:220
+msgid "ISH Verpakkingen"
+msgstr ""
+
+#: inc/shipping.php:34
+msgid "ISH delivery"
+msgstr ""
+
+#: inc/shipping.php:35
+msgid ""
+"Fixed delivery cost, free from the minimum order amount. Both amounts are "
+"set in Appearance > Customize > ISH Verpakkingen > Prices, delivery & "
+"discounts."
+msgstr ""
+
+#: inc/shipping.php:46
+msgid "Name at checkout"
+msgstr ""
+
+#: inc/shipping.php:48 inc/shipping.php:60
+msgid "Delivery"
+msgstr ""
+
+#: inc/shipping.php:51
+msgid "Tax status"
+msgstr ""
+
+#: inc/shipping.php:55
+msgid "Taxable"
+msgstr ""
+
+#: inc/shipping.php:56
+msgctxt "Tax status"
+msgid "None"
+msgstr ""
+
+#: inc/shipping.php:77
+msgid "Free delivery"
+msgstr ""
+
+#: inc/setup.php:50
+msgid "Main bar (next to “All categories”)"
+msgstr ""
+
+#: inc/setup.php:51
+msgid "Footer: customer service"
+msgstr ""
+
+#: inc/setup.php:52
+msgid "Footer: about ISH and legal"
+msgstr ""
+
+#: inc/product-fields.php:18 inc/product-fields.php:85
+msgid "Pieces per box"
+msgstr ""
+
+#: inc/product-fields.php:22
+msgid ""
+"Shown on cards and the product page, and used for the price per piece. "
+"Variations can set their own."
+msgstr ""
+
+#: inc/product-fields.php:28
+msgid "Badge"
+msgstr ""
+
+#: inc/product-fields.php:29
+msgid "e.g. Bestseller, New, Deal"
+msgstr ""
+
+#: inc/product-fields.php:31
+msgid ""
+"Small label on the product photo. Empty shows a sale badge when the product "
+"is on sale."
+msgstr ""
+
+#: inc/product-fields.php:37
+msgid "Volume discount (override)"
+msgstr ""
+
+#: inc/product-fields.php:40
+msgid ""
+"Boxes:percent, e.g. 5:4, 10:8, 25:12. Empty uses the shop default from the "
+"Customizer."
+msgstr ""
+
+#: inc/product-fields.php:46
+msgid "No volume discount"
+msgstr ""
+
+#: inc/product-fields.php:47
+msgid "Switch volume discounts off for this product."
+msgstr ""
+
+#: inc/product-fields.php:53 inc/woocommerce.php:252
+msgid "FAQ"
+msgstr ""
+
+#: inc/product-fields.php:56
+msgid "One per line: Question | Answer. Shown as a tab with FAQ schema."
+msgstr ""
+
+#: inc/admin-setup.php:14 inc/admin-setup.php:14 inc/admin-setup.php:219
+msgid "ISH setup"
+msgstr ""
+
+#: inc/admin-setup.php:48
+msgid "Not allowed."
+msgstr ""
+
+#: inc/admin-setup.php:67
+#, php-format
+msgid "%d business types created."
+msgstr ""
+
+#: inc/admin-setup.php:96
+#, php-format
+msgid "%d pages created."
+msgstr ""
+
+#: inc/admin-setup.php:102
+msgid "Footer – customer service"
+msgstr ""
+
+#: inc/admin-setup.php:103
+msgid "Footer – about & legal"
+msgstr ""
+
+#: inc/admin-setup.php:131
+msgid "Main bar"
+msgstr ""
+
+#: inc/admin-setup.php:149
+msgid "Menus created and assigned."
+msgstr ""
+
+#: inc/admin-setup.php:164
+msgid "Cart and checkout now use the classic shortcodes."
+msgstr ""
+
+#: inc/admin-setup.php:197
+#, php-format
+msgid ""
+"ISH theme: the B2B checkout fields (company, VAT number) need the classic "
+"checkout. <a href=\"%s\">Switch it in ISH setup</a>."
+msgstr ""
+
+#: inc/admin-setup.php:206
+msgid "WooCommerce is active"
+msgstr ""
+
+#: inc/admin-setup.php:207
+msgid "Checkout uses the classic checkout (needed for VAT number fields)"
+msgstr ""
+
+#: inc/admin-setup.php:208
+msgid "Prices are entered excl. VAT (WooCommerce > Settings > Tax)"
+msgstr ""
+
+#: inc/admin-setup.php:209
+#, php-format
+msgid "Taxes are enabled with a 21% standard rate for Belgium"
+msgstr ""
+
+#: inc/admin-setup.php:210
+msgid "Pretty permalinks are on (Settings > Permalinks)"
+msgstr ""
+
+#: inc/admin-setup.php:211
+msgid "A translation plugin is active (Polylang or WPML) for FR and EN"
+msgstr ""
+
+#: inc/admin-setup.php:212
+msgid "An SEO plugin is active (Rank Math or Yoast)"
+msgstr ""
+
+#: inc/admin-setup.php:213
+msgid "Mollie Payments for WooCommerce is active (Bancontact)"
+msgstr ""
+
+#: inc/admin-setup.php:214
+msgid "Business types exist"
+msgstr ""
+
+#: inc/admin-setup.php:215
+msgid "Info and legal pages exist"
+msgstr ""
+
+#: inc/admin-setup.php:223
+msgid "Status"
+msgstr ""
+
+#: inc/admin-setup.php:227
+msgid "One-click helpers"
+msgstr ""
+
+#: inc/admin-setup.php:227
+msgid ""
+"Each helper only adds what is missing; nothing is overwritten except the "
+"cart/checkout page content."
+msgstr ""
+
+#: inc/admin-setup.php:229
+msgid "Create default business types"
+msgstr ""
+
+#: inc/admin-setup.php:230
+msgid "Create info and legal pages (Dutch drafts)"
+msgstr ""
+
+#: inc/admin-setup.php:231
+msgid "Create and assign menus"
+msgstr ""
+
+#: inc/admin-setup.php:232
+msgid "Switch cart and checkout to classic"
+msgstr ""
+
+#: inc/admin-setup.php:241
+msgid "Open theme settings"
+msgstr ""
+
+#: inc/b2b-checkout.php:98
+msgid "I order as"
+msgstr ""
+
+#: inc/b2b-checkout.php:111
+msgid "Company name"
+msgstr ""
+
+#: inc/b2b-checkout.php:115 inc/b2b-checkout.php:284 inc/b2b-checkout.php:304
+msgid "VAT number"
+msgstr ""
+
+#: inc/b2b-checkout.php:134
+msgid "Please enter your company name."
+msgstr ""
+
+#: inc/b2b-checkout.php:138
+msgid "Please enter your VAT number."
+msgstr ""
+
+#: inc/b2b-checkout.php:142
+msgid "This VAT number does not look right. Example: BE0123456789."
+msgstr ""
+
+#: inc/b2b-checkout.php:148
+msgid ""
+"The EU VIES service says this VAT number is not valid. Please check it."
+msgstr ""
+
+#: inc/b2b-checkout.php:214
+msgid "VAT reverse charged (valid EU VAT number outside Belgium)."
+msgstr ""
+
+#: inc/b2b-checkout.php:219
+msgid "VIES did not answer during checkout: check this VAT number manually."
+msgstr ""
+
+#: inc/b2b-checkout.php:230
+msgid "VAT reverse charged – Article 196 of Directive 2006/112/EC."
+msgstr ""
+
+#: inc/b2b-checkout.php:288
+msgid "Customer type"
+msgstr ""
+
+#: inc/assets.php:42
+msgid "added to your cart"
+msgstr ""
+
+#: inc/assets.php:43
+msgid "View cart"
+msgstr ""
+
+#: inc/assets.php:44
+msgid "No products found"
+msgstr ""
+
+#: inc/assets.php:45
+msgid "Show all results"
+msgstr ""
+
+#: inc/assets.php:46
+msgid "boxes"
+msgstr ""
+
+#: inc/assets.php:47
+msgid "box"
+msgstr ""
+
+#: inc/assets.php:48
+msgid "per piece"
+msgstr ""
+
+#: inc/assets.php:49
+msgid "Total"
+msgstr ""
+
+#: inc/assets.php:50
+msgid "you save"
+msgstr ""
+
+#: inc/assets.php:51 inc/woocommerce.php:206 inc/vat-display.php:56
+#: inc/vat-display.php:102
+msgid "excl. VAT"
+msgstr ""
+
+#: inc/assets.php:52 inc/woocommerce.php:206 inc/vat-display.php:56
+#: inc/vat-display.php:102
+msgid "incl. VAT"
+msgstr ""
+
+#: inc/assets.php:53
+msgid "Choose a size"
+msgstr ""
+
+#: inc/woocommerce.php:36
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/woocommerce.php:38
+msgid "Home"
+msgstr ""
+
+#: inc/woocommerce.php:104
+#, php-format
+msgid "−%d%%"
+msgstr ""
+
+#: inc/woocommerce.php:106
+msgid "Sale"
+msgstr ""
+
+#: inc/woocommerce.php:119
+msgid "Available on backorder"
+msgstr ""
+
+#: inc/woocommerce.php:119
+msgid "In stock"
+msgstr ""
+
+#: inc/woocommerce.php:122
+msgid "Out of stock"
+msgstr ""
+
+#: inc/woocommerce.php:127 inc/mega-menu.php:190
+#, php-format
+msgid "Per box: %s pcs"
+msgstr ""
+
+#: inc/woocommerce.php:169
+msgid "Size"
+msgstr ""
+
+#: inc/woocommerce.php:199
+#, php-format
+msgid "Add “%s” to your cart"
+msgstr ""
+
+#: inc/woocommerce.php:203
+msgid "View product"
+msgstr ""
+
+#: inc/woocommerce.php:230
+#, php-format
+msgid "Free delivery from %s excl. VAT"
+msgstr ""
+
+#: inc/woocommerce.php:231
+msgid "Pay safely with Bancontact, card or bank transfer"
+msgstr ""
+
+#: inc/woocommerce.php:232
+msgid "Invoice with your VAT number"
+msgstr ""
+
+#: inc/woocommerce.php:260
+msgid "Specifications"
+msgstr ""
+
+#: inc/woocommerce.php:278
+msgid "Cart"
+msgstr ""
+
+#: inc/woocommerce.php:306
+msgid "You get free delivery!"
+msgstr ""
+
+#: inc/woocommerce.php:309
+#, php-format
+msgid "Add %s more (excl. VAT) for free delivery."
+msgstr ""
+
+#: inc/woocommerce.php:343
+msgid "Per box"
+msgstr ""
+
+#: inc/woocommerce.php:345
+#, php-format
+msgid "%s pcs"
+msgstr ""
+
+#: inc/woocommerce.php:358
+msgid "Fewer"
+msgstr ""
+
+#: inc/woocommerce.php:364
+msgid "More"
+msgstr ""
+
+#: inc/woocommerce.php:372
+msgid "Add to cart"
+msgstr ""
+
+#: inc/tiered-pricing.php:109 inc/tiered-pricing.php:124
+#: inc/tiered-pricing.php:194
+msgid "Volume discount"
+msgstr ""
+
+#: inc/tiered-pricing.php:194
+msgid "automatic in your cart"
+msgstr ""
+
+#: inc/tiered-pricing.php:195
+msgid "Boxes"
+msgstr ""
+
+#: inc/tiered-pricing.php:195
+msgid "Discount"
+msgstr ""
+
+#: inc/tiered-pricing.php:195
+msgid "Price per box"
+msgstr ""
+
+#: inc/tiered-pricing.php:195
+msgid "Per piece"
+msgstr ""
+
+#: inc/mega-menu.php:144
+#, php-format
+msgid "Shop by %s"
+msgstr ""
+
+#: inc/mega-menu.php:194
+#, php-format
+msgid "View all %d"
+msgstr ""
+
+#: inc/mega-menu.php:212
+msgid "Everything for your type of business on one page"
+msgstr ""
+
+#: inc/filters.php:123 inc/sectors.php:21
+msgid "Business type"
+msgstr ""
+
+#: inc/filters.php:174
+msgid "Filters"
+msgstr ""
+
+#: inc/filters.php:178
+msgid "Clear all"
+msgstr ""
+
+#: inc/filters.php:180
+msgid "Show products"
+msgstr ""
+
+#: inc/filters.php:187
+msgid "Category"
+msgstr ""
+
+#: inc/filters.php:215
+msgid "Show more"
+msgstr ""
+
+#: inc/filters.php:223
+msgid "Availability"
+msgstr ""
+
+#: inc/filters.php:223 inc/filters.php:225
+msgid "In stock only"
+msgstr ""
+
+#: inc/filters.php:233
+msgid "Price per box (€)"
+msgstr ""
+
+#: inc/filters.php:234
+msgid "Minimum"
+msgstr ""
+
+#: inc/filters.php:234
+msgid "min"
+msgstr ""
+
+#: inc/filters.php:235
+msgid "Maximum"
+msgstr ""
+
+#: inc/filters.php:235
+msgid "max"
+msgstr ""
+
+#: inc/filters.php:236
+msgid "OK"
+msgstr ""
+
+#: inc/filters.php:273
+msgid "Clear all filters"
+msgstr ""
+
+#: inc/helpers.php:33 inc/helpers.php:50
+msgid "Ordered before 2 pm, delivered tomorrow"
+msgstr ""
+
+#: inc/helpers.php:41
+msgid "Mon–Fri 8:00–17:00"
+msgstr ""
+
+#: inc/helpers.php:48
+msgid "Best price guarantee in Belgium & the Netherlands"
+msgstr ""
+
+#: inc/helpers.php:49
+msgid "Free delivery from {free} excl. VAT"
+msgstr ""
+
+#: inc/helpers.php:57 inc/helpers.php:81
+msgid "Holiday season"
+msgstr ""
+
+#: inc/helpers.php:58 inc/helpers.php:82
+msgid "Ready for your Christmas and New Year catering"
+msgstr ""
+
+#: inc/helpers.php:59
+#, php-format
+msgid "up to|−12%"
+msgstr ""
+
+#: inc/helpers.php:60 inc/helpers.php:84
+msgid "Shop holiday catering"
+msgstr ""
+
+#: inc/helpers.php:83
+msgid ""
+"Catering platters, aluminium and lids in stock. The more boxes, the bigger "
+"your discount."
+msgstr ""
+
+#: inc/helpers.php:86
+#, php-format
+msgid "up to|−12%|volume"
+msgstr ""
+
+#: inc/helpers.php:113
+msgid "Coffee to go"
+msgstr ""
+
+#: inc/helpers.php:114
+msgid "Coffee cups from 4 to 16 oz"
+msgstr ""
+
+#: inc/helpers.php:120
+msgid "Soup & salad"
+msgstr ""
+
+#: inc/helpers.php:121
+msgid "Hot or cold, to go"
+msgstr ""
+
+#: inc/helpers.php:123
+msgid "New"
+msgstr ""
+
+#: inc/helpers.php:127
+msgid "Most ordered by horeca businesses"
+msgstr ""
+
+#: inc/helpers.php:128
+msgid "Shop by category"
+msgstr ""
+
+#: inc/helpers.php:130
+msgid "What kind of business do you run?"
+msgstr ""
+
+#: inc/helpers.php:133
+msgid "The best price in Belgium and the Netherlands. Guaranteed."
+msgstr ""
+
+#: inc/helpers.php:134
+msgid ""
+"Found the same packaging cheaper at another webshop in Belgium or the "
+"Netherlands? Send us the link. We will beat it."
+msgstr ""
+
+#: inc/helpers.php:135
+msgid "How the guarantee works"
+msgstr ""
+
+#: inc/helpers.php:138
+msgid "You buy straight from the wholesaler, no middleman."
+msgstr ""
+
+#: inc/helpers.php:139
+msgid "From our own stock"
+msgstr ""
+
+#: inc/helpers.php:140
+msgid "Order before 2 pm, delivered the next working day in Belgium."
+msgstr ""
+
+#: inc/helpers.php:141
+msgid "Personal advice"
+msgstr ""
+
+#: inc/helpers.php:142
+msgid "Not sure about a size? Call us and talk to a real person."
+msgstr ""
+
+#: inc/helpers.php:143
+msgid "Easy for business"
+msgstr ""
+
+#: inc/helpers.php:144
+msgid "Prices excl. VAT, VAT invoice, pay with Bancontact or on invoice."
+msgstr ""
+
+#: inc/helpers.php:147
+msgid "Custom print"
+msgstr ""
+
+#: inc/helpers.php:148
+msgid "Your logo on cups, bags and pizza boxes"
+msgstr ""
+
+#: inc/helpers.php:149
+msgid "Free design proposal and quote within 2 working days."
+msgstr ""
+
+#: inc/helpers.php:150
+msgid "Request a quote"
+msgstr ""
+
+#: inc/helpers.php:153
+msgid "Business account"
+msgstr ""
+
+#: inc/helpers.php:154
+msgid "Always prices excl. VAT"
+msgstr ""
+
+#: inc/helpers.php:155
+msgid "VAT number checked automatically"
+msgstr ""
+
+#: inc/helpers.php:156
+msgid "Reorder in 1 click"
+msgstr ""
+
+#: inc/helpers.php:159
+msgid "Need help choosing?"
+msgstr ""
+
+#: inc/helpers.php:160
+msgid "Call or email us, we are happy to advise on sizes and quantities."
+msgstr ""
+
+#: inc/helpers.php:161
+msgid "Easy, secure payment"
+msgstr ""
+
+#: inc/helpers.php:162
+msgid ""
+"Pay with the Belgian or Dutch payment method you know. Business customers "
+"can pay by bank transfer."
+msgstr ""
+
+#: inc/helpers.php:165
+msgid "Order faster with your VAT number"
+msgstr ""
+
+#: inc/helpers.php:167
+msgid "Create account"
+msgstr ""
+
+#: inc/helpers.php:171
+msgid "Disposable packaging for horeca in Belgium"
+msgstr ""
+
+#: inc/helpers.php:172
+msgid "Fast delivery in Belgium and the Netherlands"
+msgstr ""
+
+#: inc/helpers.php:173
+msgid ""
+"Order online and pay with Bancontact, card or bank transfer. Free delivery "
+"from {free} excl. VAT. Questions about a product or a large order? Give us a"
+" call."
+msgstr ""
+
+#: inc/helpers.php:174
+msgid ""
+"ISH Verpakkingen supplies restaurants, cafés, bakeries, butchers and "
+"caterers with disposable packaging at wholesale prices. From kraft coffee "
+"cups and soup cups to pizza boxes, aluminium trays and paper bags: you order"
+" by the box and we deliver across Belgium."
+msgstr ""
+
+#: inc/helpers.php:177
+msgid "Deals in your inbox first"
+msgstr ""
+
+#: inc/helpers.php:178
+msgid "At most twice a month, unsubscribe any time."
+msgstr ""
+
+#: inc/helpers.php:478
+msgid "BELGIUM · NETHERLANDS · BELGIUM · NETHERLANDS · "
+msgstr ""
+
+#: inc/helpers.php:479
+msgid "BEST"
+msgstr ""
+
+#: inc/helpers.php:480
+msgid "PRICE"
+msgstr ""
+
+#: inc/helpers.php:481
+msgid "GUARANTEE"
+msgstr ""
+
+#: inc/term-meta.php:28
+msgid "Icon"
+msgstr ""
+
+#: inc/term-meta.php:28
+msgid "Shown in the mega menu and on tiles."
+msgstr ""
+
+#: inc/term-meta.php:30
+msgid "Tile colour"
+msgstr ""
+
+#: inc/term-meta.php:30
+msgid "Light background colour of the sector tile, e.g. #e8f3ec."
+msgstr ""
+
+#: inc/term-meta.php:31
+msgid "Image"
+msgstr ""
+
+#: inc/term-meta.php:31
+msgid ""
+"Optional. Without an image the tile shows photos of products in this sector."
+msgstr ""
+
+#: inc/term-meta.php:33
+msgid "Page heading (H1)"
+msgstr ""
+
+#: inc/term-meta.php:33
+msgid ""
+"Optional. Use the search phrase you want to rank for, e.g. “Coffee cups & "
+"disposable cups”. Empty uses the name."
+msgstr ""
+
+#: inc/term-meta.php:34
+msgid "SEO text below the products"
+msgstr ""
+
+#: inc/term-meta.php:34
+msgid "Buying guide shown under the product grid. Use H2 headings."
+msgstr ""
+
+#: inc/term-meta.php:35
+msgid ""
+"One question per line: Question | Answer. Shown as an accordion with FAQ "
+"schema for Google."
+msgstr ""
+
+#: inc/term-meta.php:36
+msgid "Mega menu promo image"
+msgstr ""
+
+#: inc/term-meta.php:36
+msgid ""
+"Seasonal banner in the mega menu for this category. Empty uses the general "
+"promo from the Customizer."
+msgstr ""
+
+#: inc/term-meta.php:37
+msgid "Mega menu promo title"
+msgstr ""
+
+#: inc/term-meta.php:38
+msgid "Mega menu promo link"
+msgstr ""
+
+#: inc/term-meta.php:57
+msgid "Choose image"
+msgstr ""
+
+#: inc/term-meta.php:58
+msgid "Remove"
+msgstr ""
+
+#: inc/term-meta.php:73
+msgid "Automatic"
+msgstr ""
+
+#: inc/vat-display.php:128
+msgid "Show prices excl. or incl. VAT"
+msgstr ""
+
+#: inc/vat-display.php:129
+msgid "Excl. VAT"
+msgstr ""
+
+#: inc/vat-display.php:129
+msgid "Incl. VAT"
+msgstr ""
+
+#: inc/sectors.php:20 inc/sectors.php:22
+msgid "Business types"
+msgstr ""
+
+#: inc/sectors.php:23
+msgid "All business types"
+msgstr ""
+
+#: inc/sectors.php:24
+msgid "Edit business type"
+msgstr ""
+
+#: inc/sectors.php:25
+msgid "Add business type"
+msgstr ""
+
+#: inc/sectors.php:26
+msgid "Search business types"
+msgstr ""
+
+#: inc/sectors.php:27
+msgid "No business types found"
+msgstr ""
+
+#: inc/sectors.php:29
+msgid "Shop by business: which kinds of horeca businesses use this product."
+msgstr ""
+
+#: inc/sectors.php:163
+msgid "View"
+msgstr ""
