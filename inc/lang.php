@@ -270,7 +270,7 @@ if ( ish_builtin_lang() ) {
 				return $url;
 			}
 			$rest = substr( $url, strlen( $home ) );
-			if ( preg_match( '#^/(wp-json|wp-content|wp-admin|wp-includes|wp-login|wp-cron|xmlrpc|feed|wp-sitemap|robots\.txt|sitemap)#', $rest ) || false !== strpos( $rest, 'rest_route=' ) || preg_match( '#^/(' . implode( '|', ish_lang_extra() ) . ')(/|$)#', $rest ) ) {
+			if ( preg_match( '#^/(wp-json|wp-content|wp-admin|wp-includes|wp-login|wp-cron|xmlrpc|robots\.txt)#', $rest ) || false !== strpos( $rest, 'rest_route=' ) || preg_match( '#^/(' . implode( '|', ish_lang_extra() ) . ')(/|$)#', $rest ) ) {
 				return $url;
 			}
 			if ( '' === $rest || '?' === $rest[0] ) {
@@ -310,6 +310,31 @@ if ( ish_builtin_lang() ) {
 			);
 			return $map[ $v ][ $lang ] ?? $v;
 		}
+	);
+
+	/* Sitemaps: /fr/wp-sitemap.xml and /en/wp-sitemap.xml list the French and English pages. */
+	add_filter(
+		'robots_txt',
+		function ( $out, $public ) {
+			if ( $public ) {
+				$root = untrailingslashit( get_option( 'home' ) );
+				foreach ( ish_lang_extra() as $l ) {
+					$out .= "Sitemap: {$root}/{$l}/wp-sitemap.xml\n";
+				}
+			}
+			return $out;
+		},
+		20,
+		2
+	);
+	/* No author sitemap (it shows user names). */
+	add_filter(
+		'wp_sitemaps_add_provider',
+		function ( $provider, $name ) {
+			return 'users' === $name ? false : $provider;
+		},
+		10,
+		2
 	);
 
 	/* hreflang alternates. */
