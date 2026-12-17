@@ -217,8 +217,12 @@ function ish_mod( $key ) {
  * @return string
  */
 function ish_t( $key ) {
-	$raw = get_theme_mod( 'ish_' . $key, null );
-	if ( null === $raw || '' === $raw ) {
+	$raw  = get_theme_mod( 'ish_' . $key, null );
+	$lang = function_exists( 'ish_tr_lang' ) ? ish_tr_lang() : '';
+	$own  = $lang ? (string) get_theme_mod( 'ish_' . $key . '_' . $lang, '' ) : '';
+	if ( '' !== $own ) {
+		$val = $own;
+	} elseif ( null === $raw || '' === $raw ) {
 		$d   = ish_defaults();
 		$val = (string) ( $d[ $key ] ?? '' );
 	} else {
@@ -405,6 +409,15 @@ function ish_languages() {
 				'current' => ! empty( $l['active'] ),
 			);
 		}
+	} elseif ( function_exists( 'ish_builtin_lang' ) && ish_builtin_lang() ) {
+		foreach ( ish_lang_defs() as $code => $d ) {
+			$langs[] = array(
+				'code'    => strtoupper( $code ),
+				'name'    => $d['name'],
+				'url'     => ish_lang_url( $code ),
+				'current' => ish_builtin_current() === $code,
+			);
+		}
 	}
 	return $langs;
 }
@@ -421,6 +434,9 @@ function ish_lang() {
 	$wpml = apply_filters( 'wpml_current_language', null );
 	if ( $wpml ) {
 		return (string) $wpml;
+	}
+	if ( function_exists( 'ish_builtin_lang' ) && ish_builtin_lang() ) {
+		return ish_builtin_current();
 	}
 	return substr( determine_locale(), 0, 2 );
 }
@@ -540,3 +556,15 @@ function ish_page_url( $slug, $fallback = '' ) {
 	}
 	return $fallback ? $fallback : home_url( '/' );
 }
+
+/**
+ * Short label of a category name: "Soep & salade" -> "Soep".
+ *
+ * @param string $name Name.
+ * @return string
+ */
+function ish_short_name( $name ) {
+	$n = trim( (string) preg_replace( '/\s*(&|&amp;|\+|,).*$/u', '', html_entity_decode( (string) $name ) ) );
+	return '' !== $n ? $n : (string) $name;
+}
+

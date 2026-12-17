@@ -75,18 +75,20 @@ $woo = class_exists( 'WooCommerce' );
 			<?php endif; ?>
 			<div class="lks" id="nav-links">
 				<?php
-				wp_nav_menu(
+				if ( ! function_exists( 'ish_category_nav' ) || ! ish_category_nav() ) {
+					wp_nav_menu(
 					array(
 						'theme_location' => 'primary',
 						'container'      => false,
 						'depth'          => 1,
-						'fallback_cb'    => function_exists( 'ish_primary_fallback' ) ? 'ish_primary_fallback' : false,
+						'fallback_cb'    => false,
 					)
-				);
+					);
+				}
 				?>
 			</div>
 			<?php if ( get_page_by_path( 'bedrukken-met-logo' ) ) : ?>
-				<a class="pr" href="<?php echo esc_url( ish_page_url( 'bedrukken-met-logo' ) ); ?>"><?php echo ish_icon( 'print', 18 ); // phpcs:ignore ?><?php echo esc_html( get_the_title( get_page_by_path( 'bedrukken-met-logo' ) ) ); ?></a>
+				<a class="pr" href="<?php echo esc_url( ish_page_url( 'bedrukken-met-logo' ) ); ?>"><?php echo ish_icon( 'print', 18 ); // phpcs:ignore ?><?php echo esc_html( _x( 'Print', 'menu bar: logo printing', 'ish' ) ); ?></a>
 			<?php endif; ?>
 			<button type="button" class="burger" aria-expanded="false" aria-controls="nav-links" aria-label="<?php esc_attr_e( 'Menu', 'ish' ); ?>"><?php echo ish_icon( 'menu', 24 ); // phpcs:ignore ?></button>
 		</div>

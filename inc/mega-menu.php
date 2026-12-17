@@ -240,3 +240,67 @@ function ish_primary_fallback() {
 	}
 	echo '</ul>';
 }
+
+/**
+ * Green menu bar: the main categories, each with a hover panel that previews
+ * a few of its products. Clicking the name opens the category page.
+ * The panels are cached; the active item is marked on each request.
+ */
+function ish_category_nav() {
+	$cats = array_slice( ish_top_categories(), 0, 6 );
+	if ( ! $cats ) {
+		return false;
+	}
+	$key   = 'ish_nav_' . (int) get_option( 'ish_cache_v', 1 ) . '_' . ish_lang();
+	$items = get_transient( $key );
+	if ( ! is_array( $items ) || is_customize_preview() ) {
+		$items = array();
+		foreach ( $cats as $c ) {
+			$items[ $c->term_id ] = ish_category_nav_item( $c );
+		}
+		set_transient( $key, $items, DAY_IN_SECONDS );
+	}
+	echo '<ul class="menu">';
+	foreach ( $cats as $c ) {
+		$on = is_tax( 'product_cat', $c->term_id ) || ( is_product() && has_term( $c->term_id, 'product_cat' ) );
+		echo '<li class="has-dd' . ( $on ? ' current-menu-item' : '' ) . '">' . ( $items[ $c->term_id ] ?? '' ) . '</li>'; // phpcs:ignore WordPress.Security.EscapeOutput
+	}
+	echo '</ul>';
+	return true;
+}
+
+/**
+ * One menu item with its product preview panel.
+ *
+ * @param WP_Term $c Category.
+ * @return string
+ */
+function ish_category_nav_item( $c ) {
+	$url   = get_term_link( $c );
+	$short = preg_replace( '/\s*&.*$/', '', $c->name );
+	$html  = '<a href="' . esc_url( $url ) . '">' . ish_icon( ish_term_icon( $c ), 18 ) . esc_html( $short ) . '</a>';
+	$ps    = wc_get_products(
+		array(
+			'status'   => 'publish',
+			'limit'    => 6,
+			'category' => array( $c->slug ),
+			'orderby'  => 'popularity',
+			'return'   => 'objects',
+		)
+	);
+	if ( ! $ps ) {
+		return $html;
+	}
+	$cards = '';
+	foreach ( $ps as $p ) {
+		$price = (float) $p->get_price();
+		$cards .= '<a class="ndp" href="' . esc_url( $p->get_permalink() ) . '"><span class="th">' . ( $p->get_image_id() ? wp_get_attachment_image( $p->get_image_id(), 'woocommerce_gallery_thumbnail', false, array( 'alt' => '', 'loading' => 'lazy' ) ) : '' ) . '</span><span class="tx"><b>' . esc_html( $p->get_name() ) . '</b>';
+		if ( $price > 0 ) {
+			$cards .= '<small>' . ( $p->is_type( 'variable' ) ? esc_html__( 'from', 'ish' ) . ' ' : '' ) . ish_dual_price_html( wc_get_price_excluding_tax( $p, array( 'price' => $price ) ), wc_get_price_including_tax( $p, array( 'price' => $price ) ), '', 2 ) . '</small>';
+		}
+		$cards .= '</span></a>';
+	}
+	/* translators: %d: number of products */
+	$all = sprintf( __( 'View all %d', 'ish' ), (int) $c->count );
+	return $html . '<div class="ndd"><div class="ndd-h"><b>' . esc_html( $c->name ) . '</b><a href="' . esc_url( $url ) . '">' . esc_html( $all ) . ' ›</a></div><div class="ndd-p">' . $cards . '</div></div>';
+}

@@ -54,7 +54,7 @@ nav.mn a,nav.mn button{color:#fff;text-decoration:none;display:flex;align-items:
 .mt{border:0;background:none;cursor:pointer;font-weight:700;padding:0 16px;min-height:50px;border-radius:12px 12px 0 0;margin-top:4px;font-size:14px}
 .mt.all{background:rgba(255,255,255,.12)}
 .mt:hover,.mt.open{background:#fff!important;color:var(--g)!important}
-.lks{display:flex;overflow:hidden;flex-wrap:wrap;height:54px;flex:1}
+.lks{display:flex;flex-wrap:nowrap;height:54px;flex:1;min-width:0}
 .lks a,nav.mn .pr{padding:0 13px;height:54px;white-space:nowrap}
 .lks a .i{opacity:.75}.lks a:hover,nav.mn .pr:hover{background:rgba(0,0,0,.14)}.lks a.on{box-shadow:inset 0 -3px 0 var(--a)}
 nav.mn .pr{color:#ffd58a;margin-left:auto}
@@ -162,7 +162,7 @@ nav.mn .burger{display:none;border:0;background:none;cursor:pointer;padding:0 12
 .ptabs button.on{background:var(--g);border-color:var(--g);color:#fff}
 /* product cards */
 .grid,ul.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
-.main .grid,ul.products{grid-template-columns:repeat(auto-fill,minmax(232px,1fr))}
+.main .grid,.main ul.products{grid-template-columns:repeat(auto-fill,minmax(232px,1fr))}
 .card{border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:#fff;position:relative;transition:box-shadow .2s,transform .2s}
 .card:hover{box-shadow:0 12px 30px rgba(15,60,35,.13);transform:translateY(-2px)}
 .card .im{aspect-ratio:1/.9;display:block;background:#fff;overflow:hidden;position:relative;padding:10px}.card .im img{width:100%;height:100%;object-fit:contain;transition:transform .3s}.card:hover .im img{transform:scale(1.05)}
@@ -402,9 +402,8 @@ footer a{color:#c5d4ca}footer b{color:#fff}
 .woocommerce-error li{margin:2px 0}
 .woocommerce-message .button,.woocommerce-info .button{order:2;min-height:38px}
 /* Single product */
-div.product{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px 44px;align-items:start}
+div.product{display:block}
 div.product .woocommerce-tabs,div.product .related,div.product .upsells,div.product .up-sells{grid-column:1/-1}
-@media(max-width:900px){div.product{grid-template-columns:1fr}}
 .woocommerce-product-gallery{position:relative;margin:0}
 .woocommerce-product-gallery__wrapper{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
 .woocommerce-product-gallery__image img{width:100%;aspect-ratio:1;object-fit:contain}
@@ -565,7 +564,7 @@ ul.products.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;paddin
 .card h2{color:var(--gx)}.card h2 a{color:var(--gx)}
 .cm li.no{color:#b42318;font-weight:600}.cm li.no:before{background:#e0544b}
 .szc{gap:5px}
-.szc button{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;color:#3f4b43;font-weight:600;cursor:pointer;line-height:1.3}
+.szc button{font-size:11.5px;border:1px solid transparent;background:var(--bg2);border-radius:5px;padding:2px 6px;color:#3f4b43;font-weight:600;cursor:pointer;line-height:1.35;font-family:inherit}
 .szc button:hover{border-color:var(--g)}
 .szc button[aria-pressed=true]{border-color:var(--g);background:var(--gl);color:var(--gd);box-shadow:inset 0 0 0 1px var(--g)}
 .szc button[data-ok="0"]{opacity:.45;text-decoration:line-through}
@@ -587,8 +586,21 @@ ul.products.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;paddin
 .dots button.on{width:28px;background:#fff}
 .dot.big.fl{position:absolute}
 /* nav menu from wp_nav_menu */
-.lks .menu{display:flex;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-.lks .menu li{display:flex}
+.lks .menu{display:flex;list-style:none;margin:0;padding:0;flex-wrap:nowrap}
+.lks .menu li{display:flex;position:relative}
+.lks .current-menu-item>a{box-shadow:inset 0 -3px 0 var(--a)}
+/* hover product preview under each category link */
+.ndd{display:none;position:absolute;left:0;top:100%;z-index:38;width:620px;max-width:calc(100vw - 40px);background:#fff;border-radius:0 0 16px 16px;box-shadow:0 24px 50px rgba(10,40,22,.25);padding:18px 20px;color:var(--ink)}
+.lks .menu li:last-child .ndd,.lks .menu li:nth-last-child(2) .ndd{left:auto;right:0}
+@media(min-width:901px){.lks li.has-dd:hover>.ndd,.lks li.has-dd:focus-within>.ndd{display:block}.lks li.has-dd:hover>a{background:#fff;color:var(--g)}.lks li.has-dd:hover>a .i{opacity:1}}
+.ndd-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}.ndd-h b{font:700 18px Poppins}.ndd-h a{color:var(--g)!important;font-size:14px;height:auto!important;padding:0!important;background:none!important}
+.ndd-p{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px}
+.lks .ndd a.ndp{display:flex;align-items:center;gap:12px;height:auto;padding:8px;border-radius:12px;color:var(--ink);white-space:normal;font-weight:400}
+.lks .ndd a.ndp:hover{background:var(--bg2);text-decoration:none}
+.ndp .th{width:60px;height:60px;border-radius:12px;background:var(--bg2);display:grid;place-items:center;flex:none;overflow:hidden}.ndp .th img{width:52px;height:52px;object-fit:contain}
+.ndp b{display:block;font-size:14px;font-weight:600;line-height:1.3}.ndp small{color:#7a1c1c;font-weight:700;font-size:13px}
+@media(max-width:1180px){.lks .menu li:nth-child(n+5){display:none}}
+@media(max-width:900px){.ndd{display:none!important}.lks .menu li:nth-child(n+5){display:flex}}
 .lks .current-menu-item>a{box-shadow:inset 0 -3px 0 var(--a)}
 @media(max-width:900px){nav.mn.open .lks .menu{flex-direction:column;width:100%}}
 /* filters */
@@ -627,3 +639,13 @@ ul.products.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;paddin
 .prose img{border-radius:12px}
 
 [hidden]{display:none!important}
+@media(min-width:861px){.fbtn{display:none!important}}
+.lay>.main>.ch1{margin-top:0}
+#addb{background:var(--g);color:#fff}#addb:hover{background:var(--gd)}#addb[disabled]{opacity:.5;cursor:not-allowed}
+#addb .dp,#addb .amount{color:inherit;font:inherit}
+.gal .thumbs{display:flex;gap:8px;flex-wrap:wrap}.gal .thumbs button{width:64px;height:64px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:4px;cursor:pointer}.gal .thumbs img{width:100%;height:100%;object-fit:contain}
+.pp .sz button .dp,.pp .sz button .amount{font:inherit;color:inherit}
+.info .note a{font-weight:600}
+.rvw>summary{display:inline-flex;min-height:40px}.rvw>summary:after{content:none}.rvw[open]>summary{margin-bottom:14px}
+.pp+.two,.two+.sec{margin-top:48px}
+.rvw:not([open]){display:inline-block}

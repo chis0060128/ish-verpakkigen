@@ -84,7 +84,45 @@ function ish_get_sectors( $hide_empty = false ) {
 			'orderby'    => 'name',
 		)
 	);
-	return is_wp_error( $terms ) ? array() : $terms;
+	if ( is_wp_error( $terms ) ) {
+		return array();
+	}
+	// Default sectors keep the order of ish_default_sectors(); others follow by name.
+	$order = array_flip( array_keys( ish_default_sectors() ) );
+	usort(
+		$terms,
+		function ( $a, $b ) use ( $order ) {
+			$x = $order[ $a->slug ] ?? 99;
+			$y = $order[ $b->slug ] ?? 99;
+			return $x === $y ? strcasecmp( $a->name, $b->name ) : $x <=> $y;
+		}
+	);
+	return $terms;
+}
+
+/**
+ * Built-in product photos per default sector, used until the sector has
+ * products with photos (or its own image).
+ *
+ * @param string $slug Sector slug.
+ * @return string[] File names in assets/img/defaults/.
+ */
+function ish_sector_default_imgs( $slug, $fallback = true ) {
+	$map = array(
+		'restaurant'   => array( '7808', '7741', '7756' ),
+		'koffiebar'    => array( '7709', '7830', '8334' ),
+		'frituur'      => array( '7741', '7808', '7601' ),
+		'pizzeria'     => array( '7611', '7756', '8334' ),
+		'bakkerij'     => array( '8329', '8334', '8345' ),
+		'traiteur'     => array( '7684', '7677', '7692' ),
+		'beenhouwerij' => array( '7717', '7756', '8345' ),
+		'foodtruck'    => array( '7741', '7830', '7562' ),
+	);
+	$base = preg_replace( '/-\d+$/', '', $slug ); // Translated copies (restaurant-2, …).
+	if ( isset( $map[ $base ] ) ) {
+		return $map[ $base ];
+	}
+	return $fallback ? array( '7684', '7830', '7756' ) : array();
 }
 
 /**
@@ -95,7 +133,7 @@ function ish_get_sectors( $hide_empty = false ) {
  * @return array{imgs:int[],cats:string[]}
  */
 function ish_sector_tile_data( $term ) {
-	$key  = 'ish_st_' . (int) get_option( 'ish_cache_v', 1 ) . '_' . $term->term_id;
+	$key  = 'ish_st_' . (int) get_option( 'ish_cache_v', 1 ) . '_' . $term->term_id . '_' . ish_lang();
 	$data = get_transient( $key );
 	if ( false !== $data ) {
 		return $data;
@@ -111,6 +149,8 @@ function ish_sector_tile_data( $term ) {
 			'fields'         => 'ids',
 			'posts_per_page' => 12,
 			'no_found_rows'  => true,
+			'orderby'        => 'menu_order date',
+			'order'          => 'ASC',
 			'tax_query'      => array( // phpcs:ignore WordPress.DB.SlowDBQuery
 				array(
 					'taxonomy' => 'ish_sector',
@@ -120,17 +160,26 @@ function ish_sector_tile_data( $term ) {
 			),
 		)
 	);
+	$count = array();
 	foreach ( $ids as $pid ) {
 		$img = (int) get_post_thumbnail_id( $pid );
 		if ( $img && count( $data['imgs'] ) < 3 ) {
 			$data['imgs'][] = $img;
 		}
 		foreach ( wp_get_post_terms( $pid, 'product_cat', array( 'parent' => 0 ) ) as $c ) {
-			if ( ! in_array( $c->name, $data['cats'], true ) && count( $data['cats'] ) < 3 ) {
-				$data['cats'][] = $c->name;
-			}
+			$n           = ish_short_name( $c->name );
+			$count[ $n ] = ( $count[ $n ] ?? 0 ) + 1;
 		}
 	}
+	// Most used categories first, short names ("Foodboxen", "Soep").
+	$names = array_keys( $count );
+	usort(
+		$names,
+		function ( $a, $b ) use ( $count, $names ) {
+			return $count[ $b ] <=> $count[ $a ] ?: array_search( $a, $names, true ) <=> array_search( $b, $names, true );
+		}
+	);
+	$data['cats'] = array_slice( $names, 0, 3 );
 	set_transient( $key, $data, DAY_IN_SECONDS );
 	return $data;
 }
@@ -148,9 +197,19 @@ function ish_sector_tile( $s, $big = true ) {
 	$thumb = '';
 	if ( $own ) {
 		$thumb = wp_get_attachment_image( $own, 'woocommerce_thumbnail', false, array( 'alt' => '', 'loading' => 'lazy' ) );
+	} elseif ( ish_sector_default_imgs( $s->slug, false ) ) {
+		// Cut-out photos (no background) look best on the coloured tiles.
+		foreach ( ish_sector_default_imgs( $s->slug ) as $f ) {
+			$thumb .= '<img src="' . esc_url( ish_default_img( $f . '.webp' ) ) . '" alt="" loading="lazy" width="120" height="120">';
+		}
 	} else {
 		foreach ( $d['imgs'] as $img ) {
 			$thumb .= wp_get_attachment_image( $img, 'woocommerce_thumbnail', false, array( 'alt' => '', 'loading' => 'lazy' ) );
+		}
+		if ( '' === $thumb ) {
+			foreach ( ish_sector_default_imgs( $s->slug ) as $f ) {
+				$thumb .= '<img src="' . esc_url( ish_default_img( $f . '.webp' ) ) . '" alt="" loading="lazy" width="120" height="120">';
+			}
 		}
 	}
 	if ( ! $big ) {

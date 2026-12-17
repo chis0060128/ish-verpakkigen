@@ -19,7 +19,7 @@ No page builder, no template, no CSS framework: one CSS file (~35 KB), one defer
 | **Btw switch** | Header toggle *Excl. btw / Incl. btw*. Instant, remembered in a cookie, cache-safe (works with LiteSpeed Cache on Hostinger). Cart and checkout follow the choice. |
 | **B2B checkout** | "I order as: Business / Private person", company name and VAT number (required for business), format check, optional **EU VIES check**, optional **reverse charge** for valid EU VAT numbers outside Belgium. VAT number appears on the order, emails, invoices (address block) and account. |
 | **Delivery** | Shipping method *ISH delivery*: fixed cost, free from a minimum. Both amounts live in the Customizer, so top bar, cart progress bar and real shipping cost always match. |
-| **Languages** | All theme text is translatable (`ish` text domain). Dutch and French translations included (`languages/`). Compatible with **WPML** and **Polylang** (language switcher in the top bar, Customizer texts registered for string translation, `wpml-config.xml`). |
+| **Languages** | Built in, no plugin: Dutch at `/`, French at `/fr/`, English at `/en/` (`inc/lang.php`). Language switch in the top bar, hreflang + `x-default`, FR/EN fields on products, pages, categories, sectors and attributes. Theme strings in `languages/*.mo`. If WPML or Polylang is ever installed, the theme hands over to it. |
 | **SEO** | hreflang (from WPML/Polylang, the theme adds `x-default`), Organization + WebSite search schema, Product schema with brand/shipping/returns, FAQPage schema, breadcrumbs, `noindex` on filtered URLs, meta description/Open Graph fallback when no SEO plugin is active, clean heading structure. |
 | **Admin helpers** | *Appearance > ISH setup*: status check plus one-click buttons to create business types, the info and legal pages (Dutch drafts), menus, and to switch cart/checkout to the classic version. |
 
@@ -34,9 +34,6 @@ Required
 
 Recommended
 
-- Translation (pick one):
-  - **WPML** *Multilingual CMS* + *WooCommerce Multilingual* (paid, easiest for WooCommerce), or
-  - **Polylang Pro** + **Polylang for WooCommerce** (paid). Polylang free alone does not translate WooCommerce products properly.
 - SEO: **Rank Math** (free) or **Yoast SEO**. The theme detects them and leaves titles/meta to them.
 - Cache: **LiteSpeed Cache** (already on Hostinger).
 - Invoices: **PDF Invoices & Packing Slips for WooCommerce** (shows the VAT number in the billing address).
@@ -111,11 +108,14 @@ Not needed: page builders (Elementor etc.), extra tiered-pricing, VAT or filter 
 
 ## 4. Translations (NL / FR / EN)
 
-1. Install WPML (+ WooCommerce Multilingual) or Polylang Pro (+ Polylang for WooCommerce).
-2. Languages: **Nederlands (default, no URL prefix)**, **Français** (`/fr/`), **English** (`/en/`). Use locales `nl_BE` and `fr_BE`.
-3. Translate products, categories, business types, pages and menus in the plugin.
-4. Texts you typed in the Customizer: *WPML > String Translation* or *Languages > Translations* (group **ISH theme**). Untouched default texts are already translated by the theme.
-5. The top-bar language switcher appears automatically. hreflang tags (including `x-default` → Dutch) are printed automatically.
+Built into the theme (`inc/lang.php`), no plugin:
+
+- Dutch has no prefix, French lives under `/fr/`, English under `/en/`. Links, cart and checkout stay in the chosen language.
+- WordPress/WooCommerce strings: install the French language pack once (Settings > General > Site language Français (Belgique), save, switch back to Nederlands (België), then Dashboard > Updates > Update translations). English needs nothing.
+- Products, pages and posts: box **Vertalingen (FR / EN)** on the edit screen. Categories, sectors and attribute values: FR/EN fields on the term edit screen. Empty = Dutch text.
+- Customizer texts: section **Vertalingen (FR / EN)** in the ISH Verpakkingen panel.
+- *Appearance > ISH setup > Fill in French and English texts* fills empty fields from `languages/content-i18n.json`.
+- hreflang `nl-BE`, `fr-BE`, `en` and `x-default` are printed on every page.
 
 Theme strings: `languages/ish.pot`. Dutch (`nl_BE`, `nl_NL`) and French (`fr_BE`, `fr_FR`) are included. Edit with Poedit or the Loco Translate plugin.
 
@@ -135,6 +135,7 @@ Theme strings: `languages/ish.pot`. Dutch (`nl_BE`, `nl_NL`) and French (`fr_BE`
 style.css               theme header only
 functions.php           loads inc/
 inc/helpers.php         settings defaults, ish_mod()/ish_t(), icons, tier parser, languages
+inc/lang.php            built-in NL/FR/EN: /fr/ /en/ URLs, locale switch, FR/EN fields, hreflang
 inc/setup.php           supports, menus, image sizes, head cleanup, logo
 inc/customizer.php      all Customizer settings (spec-driven)
 inc/assets.php          CSS/JS, font preload, inline btw class script

@@ -105,6 +105,14 @@ function ish_filter_groups() {
 			'terms' => $terms,
 		);
 	}
+	// Size first, then material and colour (like the shop preview).
+	$rank = array( 'pa_maat' => 1, 'pa_inhoud' => 2, 'pa_materiaal' => 3, 'pa_kleur' => 4 );
+	uksort(
+		$groups,
+		function ( $a, $b ) use ( $rank ) {
+			return ( $rank[ $a ] ?? 9 ) <=> ( $rank[ $b ] ?? 9 ) ?: strcmp( $a, $b );
+		}
+	);
 	// Business types as a filter on category pages.
 	$obj = get_queried_object();
 	if ( taxonomy_exists( 'ish_sector' ) && ! ( $obj instanceof WP_Term && 'ish_sector' === $obj->taxonomy ) ) {
@@ -192,6 +200,18 @@ function ish_filters_sidebar() {
 		}
 	}
 
+	if ( $obj instanceof WP_Term && 'product_cat' === $obj->taxonomy ) {
+		$kids = get_terms( array( 'taxonomy' => 'product_cat', 'parent' => $obj->parent ? $obj->parent : $obj->term_id, 'hide_empty' => true ) );
+		if ( $kids && ! is_wp_error( $kids ) ) {
+			echo '<details class="fg" open><summary>' . esc_html__( 'Type', 'ish' ) . '</summary><div class="fo">';
+			foreach ( $kids as $k ) {
+				$on = $k->term_id === $obj->term_id;
+				printf( '<a class="fl%s" href="%s"%s><i aria-hidden="true"></i><span>%s</span> <small>%d</small></a>', $on ? ' on' : '', esc_url( $on ? get_term_link( (int) $obj->parent ) : get_term_link( $k ) ), $on ? ' aria-current="true"' : '', esc_html( $k->name ), (int) $k->count );
+			}
+			echo '</div></details>';
+		}
+	}
+
 	foreach ( $groups as $tax => $g ) {
 		$chosen = ish_chosen( $g['param'] );
 		$many   = count( $g['terms'] ) > 8;
@@ -245,6 +265,8 @@ function ish_filters_sidebar() {
 		$active[] = array( 'price', '', sprintf( '€%s – €%s', '' === $min ? '0' : $min, '' === $max ? '∞' : $max ) );
 	}
 	get_template_part( 'template-parts/help' );
+	echo '<a class="pgcard" href="' . esc_url( ish_page_url( 'prijsgarantie', ish_shop_url() ) ) . '">' . ish_seal( 70 ) . '<span><b>' . esc_html__( 'Best price guarantee', 'ish' ) . '</b><small>' . esc_html__( 'Cheaper elsewhere in BE or NL? We beat it.', 'ish' ) . '</small></span></a>'; // phpcs:ignore WordPress.Security.EscapeOutput
+	echo ish_pay_badges( true ); // phpcs:ignore WordPress.Security.EscapeOutput
 	echo '</aside>';
 
 	$GLOBALS['ish_active_filters'] = $active;

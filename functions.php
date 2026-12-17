@@ -12,6 +12,7 @@ define( 'ISH_DIR', get_template_directory() );
 define( 'ISH_URI', get_template_directory_uri() );
 
 require ISH_DIR . '/inc/helpers.php';
+require ISH_DIR . '/inc/lang.php';
 require ISH_DIR . '/inc/setup.php';
 require ISH_DIR . '/inc/customizer.php';
 require ISH_DIR . '/inc/i18n.php';

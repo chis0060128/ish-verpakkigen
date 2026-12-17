@@ -56,6 +56,16 @@ add_action(
 				'description' => __( 'One per line: Question | Answer. Shown as a tab with FAQ schema.', 'ish' ),
 			)
 		);
+		woocommerce_wp_textarea_input(
+			array(
+				'id'          => '_ish_specs',
+				'label'       => __( 'Specifications', 'ish' ),
+				'rows'        => 5,
+				'placeholder' => __( "Packaging | Box of 20 × 50 pcs\nSuitable for | Coffee bar, takeaway", 'ish' ),
+				'desc_tip'    => true,
+				'description' => __( 'One per line: Name | Value. Shown in the specifications table. French and English versions go in the Translations box.', 'ish' ),
+			)
+		);
 		echo '</div>';
 	}
 );
@@ -70,6 +80,7 @@ add_action(
 		$product->update_meta_data( '_ish_tiers', $tiers );
 		$product->update_meta_data( '_ish_no_tiers', isset( $_POST['_ish_no_tiers'] ) ? 'yes' : 'no' );
 		$product->update_meta_data( '_ish_faq', isset( $_POST['_ish_faq'] ) ? sanitize_textarea_field( wp_unslash( $_POST['_ish_faq'] ) ) : '' );
+		$product->update_meta_data( '_ish_specs', isset( $_POST['_ish_specs'] ) ? sanitize_textarea_field( wp_unslash( $_POST['_ish_specs'] ) ) : '' );
 		// phpcs:enable
 	}
 );
@@ -109,3 +120,21 @@ add_action(
 	10,
 	2
 );
+
+/**
+ * Specification lines ("Name | Value") in the visitor's language.
+ *
+ * @param WC_Product $product Product.
+ * @return string
+ */
+function ish_product_specs( $product ) {
+	$lang = function_exists( 'ish_tr_lang' ) ? ish_tr_lang() : '';
+	if ( $lang ) {
+		$t = (string) get_post_meta( $product->get_id(), '_ish_specs_' . $lang, true );
+		if ( '' !== $t ) {
+			return $t;
+		}
+	}
+	return (string) $product->get_meta( '_ish_specs' );
+}
+

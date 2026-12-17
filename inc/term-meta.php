@@ -187,7 +187,8 @@ function ish_save_term_meta( $term_id ) {
  */
 function ish_term_image_id( $term ) {
 	if ( 'product_cat' === $term->taxonomy ) {
-		return (int) get_term_meta( $term->term_id, 'thumbnail_id', true );
+		$own = (int) get_term_meta( $term->term_id, 'thumbnail_id', true );
+		return $own ? $own : ish_term_product_image( $term );
 	}
 	return (int) get_term_meta( $term->term_id, 'ish_sector_image', true );
 }
@@ -272,3 +273,69 @@ function ish_term_color( $term ) {
 	$palette = array( '#e8f3ec', '#f6ede3', '#fdf3e2', '#fbe9e4', '#f3eefb', '#e6f0f7', '#f9e7e7', '#eef5e6' );
 	return $palette[ abs( crc32( $term->slug ) ) % count( $palette ) ];
 }
+
+/**
+ * Photo of the best-selling product in a category (used when the category has no image).
+ *
+ * @param WP_Term $term Category.
+ * @return int Attachment id or 0.
+ */
+function ish_term_product_image( $term ) {
+	static $memo = array();
+	if ( isset( $memo[ $term->term_id ] ) ) {
+		return $memo[ $term->term_id ];
+	}
+	$key = 'ish_ti_' . (int) get_option( 'ish_cache_v', 1 ) . '_' . $term->term_id;
+	$id  = get_transient( $key );
+	if ( false === $id ) {
+		$id  = 0;
+		$ids = get_posts(
+			array(
+				'post_type'      => 'product',
+				'post_status'    => 'publish',
+				'posts_per_page' => 5,
+				'fields'         => 'ids',
+				'no_found_rows'  => true,
+				'meta_key'       => '_thumbnail_id', // phpcs:ignore WordPress.DB.SlowDBQuery
+				'orderby'        => array( 'menu_order' => 'ASC', 'date' => 'ASC' ),
+				'tax_query'      => array( // phpcs:ignore WordPress.DB.SlowDBQuery
+					array(
+						'taxonomy' => 'product_cat',
+						'field'    => 'term_id',
+						'terms'    => array( $term->term_id ),
+					),
+				),
+			)
+		);
+		foreach ( $ids as $pid ) {
+			$id = (int) get_post_thumbnail_id( $pid );
+			if ( $id ) {
+				break;
+			}
+		}
+		set_transient( $key, $id, DAY_IN_SECONDS );
+	}
+	$memo[ $term->term_id ] = (int) $id;
+	return (int) $id;
+}
+
+/**
+ * Buying guide below the products: one column per H2 section.
+ *
+ * @param string $html Guide HTML.
+ */
+function ish_render_guide( $html ) {
+	$html = trim( (string) $html );
+	if ( '' === $html ) {
+		return;
+	}
+	$parts = preg_split( '/(?=<h2[\s>])/i', $html, -1, PREG_SPLIT_NO_EMPTY );
+	echo '<section class="guide">';
+	foreach ( $parts as $part ) {
+		if ( '' !== trim( wp_strip_all_tags( $part ) ) ) {
+			echo '<div>' . wp_kses_post( wpautop( $part ) ) . '</div>';
+		}
+	}
+	echo '</section>';
+}
+
