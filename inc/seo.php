@@ -203,3 +203,19 @@ add_filter(
 	}
 );
 
+/* Keep cart, checkout and account pages out of the sitemap (they are noindex anyway). */
+add_filter(
+	'wp_sitemaps_posts_query_args',
+	function ( $args, $post_type ) {
+		if ( 'page' === $post_type && function_exists( 'wc_get_page_id' ) ) {
+			$skip = array_filter( array_map( 'wc_get_page_id', array( 'cart', 'checkout', 'myaccount' ) ), function ( $id ) {
+				return $id > 0;
+			} );
+			$args['post__not_in'] = array_merge( (array) ( $args['post__not_in'] ?? array() ), $skip );
+		}
+		return $args;
+	},
+	10,
+	2
+);
+
