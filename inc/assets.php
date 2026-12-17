@@ -32,7 +32,7 @@ add_action(
 
 		$data = array(
 			'home'      => home_url( '/' ),
-			'storeApi'  => rest_url( 'wc/store/v1/products' ),
+			'storeApi'  => function_exists( 'ish_tr_lang' ) && ish_tr_lang() ? add_query_arg( 'ish_lang', ish_tr_lang(), rest_url( 'wc/store/v1/products' ) ) : rest_url( 'wc/store/v1/products' ),
 			'lang'      => ish_lang(),
 			'cartUrl'   => function_exists( 'wc_get_cart_url' ) ? wc_get_cart_url() : '',
 			'currency'  => '€',

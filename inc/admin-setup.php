@@ -149,6 +149,11 @@ add_action(
 			$msg = __( 'Menus created and assigned.', 'ish' );
 		}
 
+		if ( 'translations' === $do && function_exists( 'ish_tr_import' ) ) {
+			/* translators: %d: number of texts */
+			$msg = sprintf( __( '%d French and English texts filled in.', 'ish' ), ish_tr_import( false ) );
+		}
+
 		if ( 'classic' === $do && function_exists( 'wc_get_page_id' ) ) {
 			foreach ( array( 'cart' => '[woocommerce_cart]', 'checkout' => '[woocommerce_checkout]' ) as $page => $sc ) {
 				$id = wc_get_page_id( $page );
@@ -208,7 +213,7 @@ function ish_setup_page() {
 		array( 'no' === get_option( 'woocommerce_prices_include_tax' ), __( 'Prices are entered excl. VAT (WooCommerce > Settings > Tax)', 'ish' ) ),
 		array( 'yes' === get_option( 'woocommerce_calc_taxes' ), __( 'Taxes are enabled with a 21% standard rate for Belgium', 'ish' ) ),
 		array( (bool) get_option( 'permalink_structure' ), __( 'Pretty permalinks are on (Settings > Permalinks)', 'ish' ) ),
-		array( function_exists( 'pll_the_languages' ) || defined( 'ICL_SITEPRESS_VERSION' ), __( 'A translation plugin is active (Polylang or WPML) for FR and EN', 'ish' ) ),
+		array( in_array( 'fr_BE', get_available_languages(), true ) || in_array( 'fr_FR', get_available_languages(), true ), __( 'French language files for WordPress and WooCommerce are installed (for /fr/)', 'ish' ) ),
 		array( ish_seo_plugin_active(), __( 'An SEO plugin is active (Rank Math or Yoast)', 'ish' ) ),
 		array( class_exists( 'Mollie\\WooCommerce\\Plugin' ) || defined( 'M4W_PLUGIN_DIR' ) || ish_plugin_active( 'mollie-payments-for-woocommerce/mollie-payments-for-woocommerce.php' ), __( 'Mollie Payments for WooCommerce is active (Bancontact)', 'ish' ) ),
 		array( taxonomy_exists( 'ish_sector' ) && wp_count_terms( array( 'taxonomy' => 'ish_sector', 'hide_empty' => false ) ) > 0, __( 'Business types exist', 'ish' ) ),
@@ -231,6 +236,9 @@ function ish_setup_page() {
 		'menus'   => __( 'Create and assign menus', 'ish' ),
 		'classic' => __( 'Switch cart and checkout to classic', 'ish' ),
 	);
+	if ( function_exists( 'ish_tr_import' ) ) {
+		$buttons['translations'] = __( 'Fill in French and English texts (empty fields only)', 'ish' );
+	}
 	foreach ( $buttons as $do => $label ) {
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" style="display:inline-block;margin:0 8px 8px 0">';
 		wp_nonce_field( 'ish_setup' );

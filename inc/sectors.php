@@ -133,7 +133,7 @@ function ish_sector_default_imgs( $slug, $fallback = true ) {
  * @return array{imgs:int[],cats:string[]}
  */
 function ish_sector_tile_data( $term ) {
-	$key  = 'ish_st_' . (int) get_option( 'ish_cache_v', 1 ) . '_' . $term->term_id;
+	$key  = 'ish_st_' . (int) get_option( 'ish_cache_v', 1 ) . '_' . $term->term_id . '_' . ish_lang();
 	$data = get_transient( $key );
 	if ( false !== $data ) {
 		return $data;

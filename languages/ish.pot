@@ -105,7 +105,7 @@ msgstr ""
 msgid "Shop by business"
 msgstr ""
 
-#: header.php:91
+#: header.php:93
 msgid "Menu"
 msgstr ""
 
@@ -130,7 +130,7 @@ msgstr ""
 msgid "Questions about %s"
 msgstr ""
 
-#: template-parts/help.php:19 inc/term-meta.php:35
+#: template-parts/help.php:19 inc/term-meta.php:35 inc/lang.php:701
 msgid "Frequently asked questions"
 msgstr ""
 
@@ -207,7 +207,7 @@ msgid "Banner %d"
 msgstr ""
 
 #: template-parts/home/hero.php:93 inc/woocommerce.php:188
-#: inc/vat-display.php:79
+#: inc/mega-menu.php:299 inc/vat-display.php:79
 msgid "from"
 msgstr ""
 
@@ -527,7 +527,7 @@ msgstr ""
 msgid "Or: full background photo (replaces colour and product photos)"
 msgstr ""
 
-#: inc/customizer.php:130 inc/customizer.php:161
+#: inc/customizer.php:130 inc/customizer.php:161 inc/lang.php:629
 msgid "Title"
 msgstr ""
 
@@ -859,7 +859,7 @@ msgstr ""
 msgid "One per line: Question | Answer. Shown as a tab with FAQ schema."
 msgstr ""
 
-#: inc/admin-setup.php:14 inc/admin-setup.php:14 inc/admin-setup.php:219
+#: inc/admin-setup.php:14 inc/admin-setup.php:14 inc/admin-setup.php:224
 msgid "ISH setup"
 msgstr ""
 
@@ -893,89 +893,99 @@ msgstr ""
 msgid "Menus created and assigned."
 msgstr ""
 
-#: inc/admin-setup.php:164
+#: inc/admin-setup.php:154
+#, php-format
+msgid "%d French and English texts filled in."
+msgstr ""
+
+#: inc/admin-setup.php:169
 msgid "Cart and checkout now use the classic shortcodes."
 msgstr ""
 
-#: inc/admin-setup.php:197
+#: inc/admin-setup.php:202
 #, php-format
 msgid ""
 "ISH theme: the B2B checkout fields (company, VAT number) need the classic "
 "checkout. <a href=\"%s\">Switch it in ISH setup</a>."
 msgstr ""
 
-#: inc/admin-setup.php:206
+#: inc/admin-setup.php:211
 msgid "WooCommerce is active"
 msgstr ""
 
-#: inc/admin-setup.php:207
+#: inc/admin-setup.php:212
 msgid "Checkout uses the classic checkout (needed for VAT number fields)"
 msgstr ""
 
-#: inc/admin-setup.php:208
+#: inc/admin-setup.php:213
 msgid "Prices are entered excl. VAT (WooCommerce > Settings > Tax)"
 msgstr ""
 
-#: inc/admin-setup.php:209
+#: inc/admin-setup.php:214
 #, php-format
 msgid "Taxes are enabled with a 21% standard rate for Belgium"
 msgstr ""
 
-#: inc/admin-setup.php:210
+#: inc/admin-setup.php:215
 msgid "Pretty permalinks are on (Settings > Permalinks)"
 msgstr ""
 
-#: inc/admin-setup.php:211
-msgid "A translation plugin is active (Polylang or WPML) for FR and EN"
+#: inc/admin-setup.php:216
+msgid ""
+"French language files for WordPress and WooCommerce are installed (for /fr/)"
 msgstr ""
 
-#: inc/admin-setup.php:212
+#: inc/admin-setup.php:217
 msgid "An SEO plugin is active (Rank Math or Yoast)"
 msgstr ""
 
-#: inc/admin-setup.php:213
+#: inc/admin-setup.php:218
 msgid "Mollie Payments for WooCommerce is active (Bancontact)"
 msgstr ""
 
-#: inc/admin-setup.php:214
+#: inc/admin-setup.php:219
 msgid "Business types exist"
 msgstr ""
 
-#: inc/admin-setup.php:215
+#: inc/admin-setup.php:220
 msgid "Info and legal pages exist"
 msgstr ""
 
-#: inc/admin-setup.php:223
+#: inc/admin-setup.php:228
 msgid "Status"
 msgstr ""
 
-#: inc/admin-setup.php:227
+#: inc/admin-setup.php:232
 msgid "One-click helpers"
 msgstr ""
 
-#: inc/admin-setup.php:227
+#: inc/admin-setup.php:232
 msgid ""
 "Each helper only adds what is missing; nothing is overwritten except the "
 "cart/checkout page content."
 msgstr ""
 
-#: inc/admin-setup.php:229
+#: inc/admin-setup.php:234
 msgid "Create default business types"
 msgstr ""
 
-#: inc/admin-setup.php:230
+#: inc/admin-setup.php:235
 msgid "Create info and legal pages (Dutch drafts)"
 msgstr ""
 
-#: inc/admin-setup.php:231
+#: inc/admin-setup.php:236
 msgid "Create and assign menus"
 msgstr ""
 
-#: inc/admin-setup.php:232
+#: inc/admin-setup.php:237
 msgid "Switch cart and checkout to classic"
 msgstr ""
 
-#: inc/admin-setup.php:241
+#: inc/admin-setup.php:240
+msgid "Fill in French and English texts (empty fields only)"
+msgstr ""
+
+#: inc/admin-setup.php:249
 msgid "Open theme settings"
 msgstr ""
 
@@ -1202,7 +1212,7 @@ msgstr ""
 msgid "Shop by %s"
 msgstr ""
 
-#: inc/mega-menu.php:194
+#: inc/mega-menu.php:194 inc/mega-menu.php:304
 #, php-format
 msgid "View all %d"
 msgstr ""
@@ -1478,19 +1488,19 @@ msgstr ""
 msgid "At most twice a month, unsubscribe any time."
 msgstr ""
 
-#: inc/helpers.php:478
+#: inc/helpers.php:494
 msgid "BELGIUM · NETHERLANDS · BELGIUM · NETHERLANDS · "
 msgstr ""
 
-#: inc/helpers.php:479
+#: inc/helpers.php:495
 msgid "BEST"
 msgstr ""
 
-#: inc/helpers.php:480
+#: inc/helpers.php:496
 msgid "PRICE"
 msgstr ""
 
-#: inc/helpers.php:481
+#: inc/helpers.php:497
 msgid "GUARANTEE"
 msgstr ""
 
@@ -1519,7 +1529,7 @@ msgid ""
 "Optional. Without an image the tile shows photos of products in this sector."
 msgstr ""
 
-#: inc/term-meta.php:33
+#: inc/term-meta.php:33 inc/lang.php:699
 msgid "Page heading (H1)"
 msgstr ""
 
@@ -1529,7 +1539,7 @@ msgid ""
 "disposable cups”. Empty uses the name."
 msgstr ""
 
-#: inc/term-meta.php:34
+#: inc/term-meta.php:34 inc/lang.php:700
 msgid "SEO text below the products"
 msgstr ""
 
@@ -1553,7 +1563,7 @@ msgid ""
 "promo from the Customizer."
 msgstr ""
 
-#: inc/term-meta.php:37
+#: inc/term-meta.php:37 inc/lang.php:702
 msgid "Mega menu promo title"
 msgstr ""
 
@@ -1613,6 +1623,49 @@ msgstr ""
 msgid "Shop by business: which kinds of horeca businesses use this product."
 msgstr ""
 
-#: inc/sectors.php:163
+#: inc/sectors.php:211
 msgid "View"
+msgstr ""
+
+#: inc/lang.php:587 inc/lang.php:715 inc/lang.php:878
+msgid "Translations (FR / EN)"
+msgstr ""
+
+#: inc/lang.php:612
+msgid "French"
+msgstr ""
+
+#: inc/lang.php:613
+msgid "English"
+msgstr ""
+
+#: inc/lang.php:624
+msgid ""
+"Shown on the French (/fr/) and English (/en/) site. Leave a field empty to "
+"show the Dutch text."
+msgstr ""
+
+#: inc/lang.php:636
+msgid "Short description"
+msgstr ""
+
+#: inc/lang.php:641 inc/lang.php:696
+msgid "Description"
+msgstr ""
+
+#: inc/lang.php:641
+msgid "Content"
+msgstr ""
+
+#: inc/lang.php:695
+msgid "Name"
+msgstr ""
+
+#: inc/lang.php:715
+msgid "Leave a field empty to show the Dutch text."
+msgstr ""
+
+#: inc/lang.php:879
+msgid ""
+"Your own texts in French and English. Empty uses the standard translation."
 msgstr ""
