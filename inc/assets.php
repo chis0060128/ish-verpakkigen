@@ -51,6 +51,10 @@ add_action(
 				'excl'       => __( 'excl. VAT', 'ish' ),
 				'incl'       => __( 'incl. VAT', 'ish' ),
 				'chooseSize' => __( 'Choose a size', 'ish' ),
+				'incl21'     => __( 'incl. 21% VAT', 'ish' ),
+				/* translators: 1: extra boxes, 2: discount percent */
+				'more'       => __( 'Order %1$d more boxes and pay %2$s%% less per box.', 'ish' ),
+				'top'        => __( 'You get the highest volume discount.', 'ish' ),
 			),
 		);
 		wp_localize_script( 'ish', 'ISH', $data );

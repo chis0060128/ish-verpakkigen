@@ -88,7 +88,7 @@ $woo = class_exists( 'WooCommerce' );
 				?>
 			</div>
 			<?php if ( get_page_by_path( 'bedrukken-met-logo' ) ) : ?>
-				<a class="pr" href="<?php echo esc_url( ish_page_url( 'bedrukken-met-logo' ) ); ?>"><?php echo ish_icon( 'print', 18 ); // phpcs:ignore ?><?php echo esc_html( get_the_title( get_page_by_path( 'bedrukken-met-logo' ) ) ); ?></a>
+				<a class="pr" href="<?php echo esc_url( ish_page_url( 'bedrukken-met-logo' ) ); ?>"><?php echo ish_icon( 'print', 18 ); // phpcs:ignore ?><?php echo esc_html( _x( 'Print', 'menu bar: logo printing', 'ish' ) ); ?></a>
 			<?php endif; ?>
 			<button type="button" class="burger" aria-expanded="false" aria-controls="nav-links" aria-label="<?php esc_attr_e( 'Menu', 'ish' ); ?>"><?php echo ish_icon( 'menu', 24 ); // phpcs:ignore ?></button>
 		</div>

@@ -146,6 +146,12 @@ function ish_lang_boot() {
 		}
 		$_SERVER['REQUEST_URI'] = $home . $rest;
 		$rel                    = $rest;
+		// Some servers also pass the path as PATH_INFO / PHP_SELF.
+		foreach ( array( 'PATH_INFO', 'PHP_SELF' ) as $k ) {
+			if ( ! empty( $_SERVER[ $k ] ) ) {
+				$_SERVER[ $k ] = preg_replace( '#(^|/)' . $lang . '(/|$)#', '$1', (string) $_SERVER[ $k ], 1 );
+			}
+		}
 	}
 	ish_lang_request_path( $rel );
 	ish_builtin_current( $lang );
@@ -546,7 +552,7 @@ if ( ish_builtin_lang() ) {
 			};
 			foreach ( ish_tr_post_types() as $pt ) {
 				foreach ( ish_lang_extra() as $l ) {
-					foreach ( array( 'title', 'excerpt', 'content' ) as $f ) {
+					foreach ( array( 'title', 'excerpt', 'content', 'specs' ) as $f ) {
 						register_post_meta(
 							$pt,
 							'_ish_' . $f . '_' . $l,
@@ -638,6 +644,14 @@ function ish_tr_meta_box( $post ) {
 				esc_textarea( (string) get_post_meta( $post->ID, '_ish_excerpt_' . $l, true ) )
 			);
 		}
+		if ( 'product' === $post->post_type ) {
+			printf(
+				'<p><label><strong>%s</strong><br><textarea class="widefat" rows="4" name="ish_tr[specs_%s]">%s</textarea></label></p>',
+				esc_html__( 'Specifications', 'ish' ),
+				esc_attr( $l ),
+				esc_textarea( (string) get_post_meta( $post->ID, '_ish_specs_' . $l, true ) )
+			);
+		}
 		echo '<p><strong>' . esc_html( 'product' === $post->post_type ? __( 'Description', 'ish' ) : __( 'Content', 'ish' ) ) . '</strong></p>';
 		wp_editor(
 			(string) get_post_meta( $post->ID, '_ish_content_' . $l, true ),
@@ -667,11 +681,11 @@ function ish_tr_save_post( $post_id, $post ) {
 	}
 	$in = isset( $_POST['ish_tr'] ) && is_array( $_POST['ish_tr'] ) ? wp_unslash( $_POST['ish_tr'] ) : array(); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
 	foreach ( ish_lang_extra() as $l ) {
-		foreach ( array( 'title', 'excerpt', 'content' ) as $f ) {
+		foreach ( array( 'title', 'excerpt', 'content', 'specs' ) as $f ) {
 			if ( ! isset( $in[ $f . '_' . $l ] ) ) {
 				continue;
 			}
-			$v = 'title' === $f ? sanitize_text_field( $in[ $f . '_' . $l ] ) : wp_kses_post( $in[ $f . '_' . $l ] );
+			$v = 'title' === $f ? sanitize_text_field( $in[ $f . '_' . $l ] ) : ( 'specs' === $f ? sanitize_textarea_field( $in[ $f . '_' . $l ] ) : wp_kses_post( $in[ $f . '_' . $l ] ) );
 			if ( '' === trim( $v ) ) {
 				delete_post_meta( $post_id, '_ish_' . $f . '_' . $l );
 			} else {
@@ -806,7 +820,8 @@ function ish_tr_import( $overwrite = false ) {
 			}
 			foreach ( (array) $tr as $l => $fields ) {
 				foreach ( (array) $fields as $f => $val ) {
-					$post_set( $post->ID, '_ish_' . $f . '_' . $l, $val );
+					// "nl" fills Dutch product specifications (empty fields only).
+					$post_set( $post->ID, 'nl' === $l ? '_ish_' . $f : '_ish_' . $f . '_' . $l, $val );
 				}
 			}
 		}
@@ -842,6 +857,13 @@ function ish_tr_import( $overwrite = false ) {
 			}
 			foreach ( (array) $tr as $l => $fields ) {
 				foreach ( (array) $fields as $f => $val ) {
+					// "nl" fills the Dutch SEO text and FAQ (empty fields only).
+					if ( 'nl' === $l ) {
+						if ( in_array( $f, array( 'faq', 'bottom_content', 'h1' ), true ) ) {
+							$term_set( $t->term_id, 'ish_' . $f, $val );
+						}
+						continue;
+					}
 					$term_set( $t->term_id, 'ish_' . $f . '_' . $l, $val );
 				}
 			}

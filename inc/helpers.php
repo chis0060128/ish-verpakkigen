@@ -556,3 +556,15 @@ function ish_page_url( $slug, $fallback = '' ) {
 	}
 	return $fallback ? $fallback : home_url( '/' );
 }
+
+/**
+ * Short label of a category name: "Soep & salade" -> "Soep".
+ *
+ * @param string $name Name.
+ * @return string
+ */
+function ish_short_name( $name ) {
+	$n = trim( (string) preg_replace( '/\s*(&|&amp;|\+|,).*$/u', '', html_entity_decode( (string) $name ) ) );
+	return '' !== $n ? $n : (string) $name;
+}
+

@@ -186,3 +186,20 @@ function ish_term_h1( $term ) {
 	$h = trim( (string) get_term_meta( $term->term_id, 'ish_h1', true ) );
 	return $h ? $h : $term->name;
 }
+
+/* Category pages: the SEO phrase ("Koffiebekers & wegwerpbekers kopen") becomes the page title. */
+add_filter(
+	'document_title_parts',
+	function ( $parts ) {
+		if ( ish_seo_plugin_active() || ! is_tax( 'product_cat' ) ) {
+			return $parts;
+		}
+		$t   = get_queried_object();
+		$seo = $t instanceof WP_Term ? (string) get_term_meta( $t->term_id, 'ish_h1', true ) : '';
+		if ( '' !== $seo ) {
+			$parts['title'] = $seo;
+		}
+		return $parts;
+	}
+);
+

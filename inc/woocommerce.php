@@ -95,7 +95,15 @@ function ish_product_badge( $product ) {
 	$b = trim( (string) $product->get_meta( '_ish_badge' ) );
 	if ( $b ) {
 		$mod = sanitize_html_class( strtolower( remove_accents( $b ) ) );
-		return array( $b, $mod );
+		// Standard badges in the visitor's language.
+		$std = array(
+			'bestseller' => __( 'Bestseller', 'ish' ),
+			'nieuw'      => __( 'New', 'ish' ),
+			'new'        => __( 'New', 'ish' ),
+			'actie'      => __( 'Deal', 'ish' ),
+			'deal'       => __( 'Deal', 'ish' ),
+		);
+		return array( $std[ $mod ] ?? $b, $mod );
 	}
 	if ( $product->is_on_sale() ) {
 		if ( $product->is_type( 'simple' ) && $product->get_regular_price() > 0 ) {
@@ -167,7 +175,7 @@ function ish_card_buy( $product ) {
 
 	if ( count( $vars ) > 1 ) {
 		echo '<div class="szc" role="group" aria-label="' . esc_attr__( 'Size', 'ish' ) . '">';
-		foreach ( array_slice( $vars, 0, 6 ) as $k => $v ) {
+		foreach ( array_slice( $vars, 0, 4 ) as $k => $v ) {
 			printf(
 				'<button type="button" data-vid="%1$d" data-ex="%2$s" data-in="%3$s" data-sku="%4$s" data-ok="%5$d" aria-pressed="false">%6$s</button>',
 				(int) $v->get_id(),
@@ -178,8 +186,8 @@ function ish_card_buy( $product ) {
 				esc_html( wc_get_formatted_variation( $v, true, false, false ) )
 			);
 		}
-		if ( count( $vars ) > 6 ) {
-			echo '<a href="' . esc_url( $product->get_permalink() ) . '">+' . ( count( $vars ) - 6 ) . '</a>';
+		if ( count( $vars ) > 4 ) {
+			echo '<a href="' . esc_url( $product->get_permalink() ) . '">+' . ( count( $vars ) - 4 ) . '</a>';
 		}
 		echo '</div>';
 	}

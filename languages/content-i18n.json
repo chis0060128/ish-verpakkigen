@@ -2,50 +2,80 @@
  "product": {
   "huishoudfolie-300-m-met-snijbox-6-rollen": {
    "fr": {
-    "title": "Film étirable 300 m avec boîte distributrice – 6 rouleaux"
+    "title": "Film étirable 300 m avec boîte distributrice – 6 rouleaux",
+    "specs": "Longueur par rouleau | 300 m\nVersion | Boîte distributrice\nConditionnement | Carton de 6 rouleaux\nPar paquet | 6 rouleaux\nTotal par carton | 6 rouleaux\nConvient pour | Commerce de détail · traiteur · restaurant · emballage général"
    },
    "en": {
-    "title": "Cling film 300 m with cutter box – 6 rolls"
+    "title": "Cling film 300 m with cutter box – 6 rolls",
+    "specs": "Length per roll | 300 m\nVersion | Cutter box\nPackaging | Box of 6 rolls\nPer pack | 6 rolls\nTotal per box | 6 rolls\nSuitable for | Retail · catering · restaurant · general packaging"
+   },
+   "nl": {
+    "specs": "Lengte per rol | 300 m\nUitvoering | Snijbox\nVerpakking | Doos van 6 rollen\nPer pakje | 6 rollen\nTotaal per doos | 6 rollen\nGeschikt voor | Retail / supermarket · catering · restaurant · general packaging"
    }
   },
   "huishoudfolie-250-m-4-rollen": {
    "fr": {
-    "title": "Film étirable 250 m – 4 rouleaux"
+    "title": "Film étirable 250 m – 4 rouleaux",
+    "specs": "Longueur par rouleau | 250 m\nVersion | Rouleau\nConditionnement | Carton de 4 rouleaux\nPar paquet | 4 rouleaux\nTotal par carton | 4 rouleaux\nConvient pour | Commerce de détail · traiteur · restaurant · emballage général"
    },
    "en": {
-    "title": "Cling film 250 m – 4 rolls"
+    "title": "Cling film 250 m – 4 rolls",
+    "specs": "Length per roll | 250 m\nVersion | Roll\nPackaging | Box of 4 rolls\nPer pack | 4 rolls\nTotal per box | 4 rolls\nSuitable for | Retail · catering · restaurant · general packaging"
+   },
+   "nl": {
+    "specs": "Lengte per rol | 250 m\nUitvoering | Rol\nVerpakking | Doos van 4 rollen\nPer pakje | 4 rollen\nTotaal per doos | 4 rollen\nGeschikt voor | Retail / supermarket · catering · restaurant · general packaging"
    }
   },
   "dessertbekers-op-voet": {
    "fr": {
-    "title": "Coupes à dessert sur pied"
+    "title": "Coupes à dessert sur pied",
+    "specs": "Forme | Sur pied\nConvient pour | Restaurant · boulangerie · traiteur – plats froids"
    },
    "en": {
-    "title": "Stemmed dessert cups"
+    "title": "Stemmed dessert cups",
+    "specs": "Shape | Stemmed\nSuitable for | Restaurant · bakery · catering – cold food"
+   },
+   "nl": {
+    "specs": "Vorm | Op voet\nGeschikt voor | Restaurant · bakkerij · catering – cold food"
    }
   },
   "taartpuntdoos-met-deksel-zwart": {
    "fr": {
-    "title": "Boîte part de gâteau avec couvercle, noire"
+    "title": "Boîte part de gâteau avec couvercle, noire",
+    "specs": "Version | Bac + couvercle\nConvient pour | Boulangerie · restaurant · commerce de détail · emporter & livraison"
    },
    "en": {
-    "title": "Cake slice box with lid, black"
+    "title": "Cake slice box with lid, black",
+    "specs": "Version | Base + lid\nSuitable for | Bakery · restaurant · retail · takeaway & delivery"
+   },
+   "nl": {
+    "specs": "Uitvoering | Bak + deksel\nGeschikt voor | Bakkerij · restaurant · retail / supermarkt · afhaal & levering"
    }
   },
   "kraft-papieren-koffiebekers": {
    "fr": {
-    "title": "Gobelets à café en papier kraft"
+    "title": "Gobelets à café en papier kraft",
+    "specs": "Conditionnement | Carton – 20 × 50 pcs\nPar paquet | 50 pcs\nNombre de paquets | 20\nTotal par carton | 1.000 pcs\nConvient pour | Bar à café · emporter & livraison · restaurant"
    },
    "en": {
-    "title": "Kraft paper coffee cups"
+    "title": "Kraft paper coffee cups",
+    "specs": "Packaging | Box – 20 × 50 pcs\nPer pack | 50 pcs\nNumber of packs | 20\nTotal per box | 1.000 pcs\nSuitable for | Coffee bar · takeaway & delivery · restaurant"
+   },
+   "nl": {
+    "specs": "Verpakking | Doos – 20 × 50 st.\nPer pakje | 50 st.\nAantal pakjes | 20\nTotaal per doos | 1.000 st.\nGeschikt voor | Koffiebar / café · afhaal & levering · restaurant"
    }
   },
   "kartonnen-koffiebekers-wit": {
    "fr": {
-    "title": "Gobelets à café en carton blanc"
+    "title": "Gobelets à café en carton blanc",
+    "specs": "Conditionnement | 20 × 50 pcs / 25 × 100 pcs\nPar paquet | 50 pcs / 100 pcs\nNombre de paquets | 20 / 25\nTotal par carton | 1.000 pcs / 2.500 pcs\nConvient pour | Bar à café · emporter & livraison · restaurant"
    },
    "en": {
-    "title": "White paper coffee cups"
+    "title": "White paper coffee cups",
+    "specs": "Packaging | 20 × 50 pcs / 25 × 100 pcs\nPer pack | 50 pcs / 100 pcs\nNumber of packs | 20 / 25\nTotal per box | 1.000 pcs / 2.500 pcs\nSuitable for | Coffee bar · takeaway & delivery · restaurant"
+   },
+   "nl": {
+    "specs": "Verpakking | 20 × 50 st. / 25 × 100 st.\nPer pakje | 50 st. / 100 st.\nAantal pakjes | 20 / 25\nTotaal per doos | 1.000 st. / 2.500 st.\nGeschikt voor | Koffiebar / café · afhaal & levering · restaurant"
    }
   },
   "vetvrij-papier-casse-papier": {
@@ -58,10 +88,15 @@
   },
   "ronde-soepkom-serie-115-transparant": {
    "fr": {
-    "title": "Bol à soupe rond série 115, transparent"
+    "title": "Bol à soupe rond série 115, transparent",
+    "specs": "Forme | Rond\nConditionnement | Carton de 500 pcs / Carton de 250 pcs\nPar paquet | 500 pcs / 250 pcs\nTotal par carton | 500 pcs / 250 pcs\nSérie | 115\nConvient pour | Plats chauds · emporter & livraison · restaurant · commerce de détail"
    },
    "en": {
-    "title": "Round soup bowl series 115, clear"
+    "title": "Round soup bowl series 115, clear",
+    "specs": "Shape | Round\nPackaging | Box of 500 pcs / Box of 250 pcs\nPer pack | 500 pcs / 250 pcs\nTotal per box | 500 pcs / 250 pcs\nSeries | 115\nSuitable for | Hot food · takeaway & delivery · restaurant · retail"
+   },
+   "nl": {
+    "specs": "Vorm | Rond\nVerpakking | Doos van 500 st. / Doos van 250 st.\nPer pakje | 500 st. / 250 st.\nTotaal per doos | 500 st. / 250 st.\nSerie | 115\nGeschikt voor | Warme gerechten · afhaal & levering · restaurant · retail / supermarkt"
    }
   },
   "microbox-zwart-met-vakken-deksel": {
@@ -74,18 +109,28 @@
   },
   "transparante-frappebekers-pet": {
    "fr": {
-    "title": "Gobelets frappé transparents PET"
+    "title": "Gobelets frappé transparents PET",
+    "specs": "Conditionnement | Carton de 1000 pcs\nPar paquet | 1000 pcs\nTotal par carton | 1000 pcs\nConvient pour | Plats / boissons froids · restaurant · traiteur · emporter & livraison · commerce de détail"
    },
    "en": {
-    "title": "Clear PET frappé cups"
+    "title": "Clear PET frappé cups",
+    "specs": "Packaging | Box of 1000 pcs\nPer pack | 1000 pcs\nTotal per box | 1000 pcs\nSuitable for | Cold food / drinks · restaurant · catering · takeaway & delivery · retail"
+   },
+   "nl": {
+    "specs": "Verpakking | Doos van 1000 st.\nPer pakje | 1000 st.\nTotaal per doos | 1000 st.\nGeschikt voor | Koude gerechten / dranken · restaurant · catering · afhaal & levering · retail / supermarkt"
    }
   },
   "rechthoekige-bakken-serie-174-500-st": {
    "fr": {
-    "title": "Barquettes rectangulaires série 174 – 500 pcs"
+    "title": "Barquettes rectangulaires série 174 – 500 pcs",
+    "specs": "Forme | Rectangulaire\nConditionnement | Carton de 500 pcs\nPar paquet | 500 pcs\nTotal par carton | 500 pcs\nConvient pour | Emporter & livraison · restaurant · commerce de détail"
    },
    "en": {
-    "title": "Rectangular containers series 174 – 500 pcs"
+    "title": "Rectangular containers series 174 – 500 pcs",
+    "specs": "Shape | Rectangular\nPackaging | Box of 500 pcs\nPer pack | 500 pcs\nTotal per box | 500 pcs\nSuitable for | Takeaway & delivery · restaurant · retail"
+   },
+   "nl": {
+    "specs": "Vorm | Rechthoekig\nVerpakking | Doos van 500 st.\nPer pakje | 500 st.\nTotaal per doos | 500 st.\nGeschikt voor | Afhaal & delivery · restaurant · retail / supermarkt"
    }
   },
   "diamond-saladekom-rond-transparant": {
@@ -98,26 +143,41 @@
   },
   "saladebak-met-vast-deksel-250-2000-cc": {
    "fr": {
-    "title": "Barquette salade à couvercle attenant, 250 – 2000 cc"
+    "title": "Barquette salade à couvercle attenant, 250 – 2000 cc",
+    "specs": "Couvercle | Couvercle attenant\nConditionnement | 6 × 100 / 4 × 100 / 4 × 50 pcs\nPar paquet | 100 pcs / 50 pcs\nNombre de paquets | 6 / 4\nTotal par carton | 600 / 400 / 200 pcs\nConvient pour | Plats froids / frais · restaurant · emporter & livraison · commerce de détail · boucherie"
    },
    "en": {
-    "title": "Salad container with hinged lid, 250 – 2000 cc"
+    "title": "Salad container with hinged lid, 250 – 2000 cc",
+    "specs": "Lid | Hinged lid\nPackaging | 6 × 100 / 4 × 100 / 4 × 50 pcs\nPer pack | 100 pcs / 50 pcs\nNumber of packs | 6 / 4\nTotal per box | 600 / 400 / 200 pcs\nSuitable for | Cold / fresh food · restaurant · takeaway & delivery · retail · butcher"
+   },
+   "nl": {
+    "specs": "Deksel | Vast deksel\nVerpakking | 6 × 100 / 4 × 100 / 4 × 50 st.\nPer pakje | 100 st. / 50 st.\nAantal pakjes | 6 / 4\nTotaal per doos | 600 / 400 / 200 st.\nGeschikt voor | Koud / vers eten · restaurant · afhaal & levering · retail / supermarkt · beenhouwerij"
    }
   },
   "borden-met-vakken-wit": {
    "fr": {
-    "title": "Assiettes à compartiments, blanches"
+    "title": "Assiettes à compartiments, blanches",
+    "specs": "Forme | Rond\nConditionnement | Carton de 8 × 100 pcs\nPar paquet | 100 pcs\nNombre de paquets | 8\nTotal par carton | 800 pcs\nConvient pour | Restaurant · traiteur · emporter & livraison · commerce de détail"
    },
    "en": {
-    "title": "White plates with compartments"
+    "title": "White plates with compartments",
+    "specs": "Shape | Round\nPackaging | Box of 8 × 100 pcs\nPer pack | 100 pcs\nNumber of packs | 8\nTotal per box | 800 pcs\nSuitable for | Restaurant · catering · takeaway & delivery · retail"
+   },
+   "nl": {
+    "specs": "Vorm | Rond\nVerpakking | Doos van 8 × 100 st.\nPer pakje | 100 st.\nAantal pakjes | 8\nTotaal per doos | 800 st.\nGeschikt voor | Restaurant · catering · afhaal & levering · retail / supermarkt"
    }
   },
   "airpac-xpp-ronde-bakken": {
    "fr": {
-    "title": "Pots ronds Airpac XPP"
+    "title": "Pots ronds Airpac XPP",
+    "specs": "Contenance | 350cc – 11.8oz · 500cc – 16.9oz · 750cc – 25.4oz\nForme | Rond\nConditionnement | Carton – 24 × 25 pcs\nPar paquet | 25 pcs\nNombre de paquets | 24\nTotal par carton | 600 pcs\nConvient pour | Traiteur · snack · fast-food"
    },
    "en": {
-    "title": "Airpac XPP round containers"
+    "title": "Airpac XPP round containers",
+    "specs": "Capacity | 350cc – 11.8oz · 500cc – 16.9oz · 750cc – 25.4oz\nShape | Round\nPackaging | Box – 24 × 25 pcs\nPer pack | 25 pcs\nNumber of packs | 24\nTotal per box | 600 pcs\nSuitable for | Catering · snack bar · fast food"
+   },
+   "nl": {
+    "specs": "Inhoud | 350cc – 11.8oz · 500cc – 16.9oz · 750cc – 25.4oz\nVorm | Rond\nVerpakking | Doos – 24 × 25 st.\nPer pakje | 25 st.\nAantal pakjes | 24\nTotaal per doos | 600 st.\nGeschikt voor | Catering · snackbar · fastfood"
    }
   },
   "ronde-beenhouwersbak-pp-re101": {
@@ -130,50 +190,80 @@
   },
   "rechthoekige-beenhouwersschaal-pp-re108": {
    "fr": {
-    "title": "Barquette boucherie rectangulaire PP RE108"
+    "title": "Barquette boucherie rectangulaire PP RE108",
+    "specs": "Forme | Rectangulaire\nModèle | RE108\nGamme | Pro Pack\nConditionnement | Carton de 10 × 100 pcs\nPar paquet | 100 pcs\nNombre de paquets | 10\nTotal par carton | 1.000 pcs\nConvient pour | Boucherie · commerce de détail · restaurant · snack / fast-food"
    },
    "en": {
-    "title": "Rectangular butcher tray PP RE108"
+    "title": "Rectangular butcher tray PP RE108",
+    "specs": "Shape | Rectangular\nModel | RE108\nRange | Pro Pack\nPackaging | Box of 10 × 100 pcs\nPer pack | 100 pcs\nNumber of packs | 10\nTotal per box | 1.000 pcs\nSuitable for | Butcher · retail · restaurant · snack bar / fast food"
+   },
+   "nl": {
+    "specs": "Vorm | Rechthoekig\nModel | RE108\nLijn | Pro Pack\nVerpakking | Doos van 10 × 100 st.\nPer pakje | 100 st.\nAantal pakjes | 10\nTotaal per doos | 1.000 st.\nGeschikt voor | Beenhouwerij · retail / supermarkt · restaurant · snackbar / fastfood"
    }
   },
   "kartonnen-koffiebekers-coffee-to-go": {
    "fr": {
-    "title": "Gobelets en carton « Coffee to go »"
+    "title": "Gobelets en carton « Coffee to go »",
+    "specs": "Conditionnement | 20 × 50 pcs / 25 × 100 pcs (selon la taille)\nPar paquet | 50 pcs / 100 pcs\nNombre de paquets | 20 / 25\nTotal par carton | 1.000 pcs / 2.500 pcs\nConvient pour | Bar à café · emporter & livraison · restaurant"
    },
    "en": {
-    "title": "\"Coffee to go\" paper cups"
+    "title": "\"Coffee to go\" paper cups",
+    "specs": "Packaging | 20 × 50 pcs / 25 × 100 pcs (per size)\nPer pack | 50 pcs / 100 pcs\nNumber of packs | 20 / 25\nTotal per box | 1.000 pcs / 2.500 pcs\nSuitable for | Coffee bar · takeaway & delivery · restaurant"
+   },
+   "nl": {
+    "specs": "Verpakking | 20 × 50 st. / 25 × 100 st. (per maat)\nPer pakje | 50 st. / 100 st.\nAantal pakjes | 20 / 25\nTotaal per doos | 1.000 st. / 2.500 st.\nGeschikt voor | Koffiebar / café · afhaal & levering · restaurant"
    }
   },
   "aluminiumfolie-14-micron-6-rollen": {
    "fr": {
-    "title": "Papier aluminium 14 microns – 6 rouleaux"
+    "title": "Papier aluminium 14 microns – 6 rouleaux",
+    "specs": "Épaisseur | 14 micron\nLargeur | 30 cm / 45 cm\nConditionnement | Carton de 6 rouleaux\nPar paquet | 6 rouleaux\nTotal par carton | 6 rouleaux\nConvient pour | Traiteur · restaurants · commerce de détail"
    },
    "en": {
-    "title": "Aluminium foil 14 micron – 6 rolls"
+    "title": "Aluminium foil 14 micron – 6 rolls",
+    "specs": "Thickness | 14 micron\nWidth | 30 cm / 45 cm\nPackaging | Box of 6 rolls\nPer pack | 6 rolls\nTotal per box | 6 rolls\nSuitable for | Catering · restaurants · retail"
+   },
+   "nl": {
+    "specs": "Dikte | 14 micron\nBreedte | 30 cm / 45 cm\nVerpakking | Doos van 6 rollen\nPer pakje | 6 rollen\nTotaal per doos | 6 rollen\nGeschikt voor | Catering · restaurants · retail / supermarkt"
    }
   },
   "ovale-aluminium-schalen": {
    "fr": {
-    "title": "Plats ovales en aluminium"
+    "title": "Plats ovales en aluminium",
+    "specs": "Forme | Ovale\nConditionnement | 10 × 10 pcs / 100 pcs / 50 pcs\nPar paquet | 10 / 100 / 50 pcs\nNombre de paquets | 10 (33 cm) / non précisé (autres)\nTotal par carton | 100 / 100 / 50 / 50 pcs\nConvient pour | Traiteur · restaurant\nPropriétés | Résiste à la chaleur · va au four"
    },
    "en": {
-    "title": "Oval aluminium trays"
+    "title": "Oval aluminium trays",
+    "specs": "Shape | Oval\nPackaging | 10 × 10 pcs / 100 pcs / 50 pcs\nPer pack | 10 / 100 / 50 pcs\nNumber of packs | 10 (33 cm) / not stated (others)\nTotal per box | 100 / 100 / 50 / 50 pcs\nSuitable for | Catering · restaurant\nFeatures | Heat resistant · oven safe"
+   },
+   "nl": {
+    "specs": "Vorm | Ovaal\nVerpakking | 10 × 10 st. / 100 st. / 50 st.\nPer pakje | 10 / 100 / 50 st.\nAantal pakjes | 10 (33 cm) / niet vermeld (andere)\nTotaal per doos | 100 / 100 / 50 / 50 st.\nGeschikt voor | Catering · restaurant\nEigenschappen | Hittebestendig · ovenvast"
    }
   },
   "zwarte-cateringschaal-deksel": {
    "fr": {
-    "title": "Plateau traiteur noir + couvercle"
+    "title": "Plateau traiteur noir + couvercle",
+    "specs": "Forme | Octogonal\nVersion | Couvercle + fond\nConditionnement | 10 × 10 pcs\nPar paquet | 10 pcs\nNombre de paquets | 10\nConvient pour | Traiteur · restaurant"
    },
    "en": {
-    "title": "Black catering platter + lid"
+    "title": "Black catering platter + lid",
+    "specs": "Shape | Octagonal\nVersion | Lid + base\nPackaging | 10 × 10 pcs\nPer pack | 10 pcs\nNumber of packs | 10\nSuitable for | Catering · restaurant"
+   },
+   "nl": {
+    "specs": "Vorm | Achthoekig\nUitvoering | Deksel + bodem\nVerpakking | 10 × 10 st.\nPer pakje | 10 st.\nAantal pakjes | 10\nGeschikt voor | Catering · restaurant"
    }
   },
   "transparant-deksel-voor-cateringschaal-5-x-10-st": {
    "fr": {
-    "title": "Couvercle transparent pour plateau traiteur – 5 × 10 pcs"
+    "title": "Couvercle transparent pour plateau traiteur – 5 × 10 pcs",
+    "specs": "Forme | Octogonal · dôme\nConditionnement | Carton de 5 × 10 pcs\nPar paquet | 10 pcs\nNombre de paquets | 5\nTotal par carton | 50 pcs\nConvient pour | Traiteur · restaurant"
    },
    "en": {
-    "title": "Clear lid for catering platter – 5 × 10 pcs"
+    "title": "Clear lid for catering platter – 5 × 10 pcs",
+    "specs": "Shape | Octagonal · dome\nPackaging | Box of 5 × 10 pcs\nPer pack | 10 pcs\nNumber of packs | 5\nTotal per box | 50 pcs\nSuitable for | Catering · restaurant"
+   },
+   "nl": {
+    "specs": "Vorm | Achthoekig · koepel\nVerpakking | Doos van 5 × 10 st.\nPer pakje | 10 st.\nAantal pakjes | 5\nTotaal per doos | 50 st.\nGeschikt voor | Catering · restaurant"
    }
   },
   "cateringschaal-zwart": {
@@ -186,82 +276,132 @@
   },
   "cateringbox": {
    "fr": {
-    "title": "Boîte traiteur"
+    "title": "Boîte traiteur",
+    "specs": "Conditionnement | 10 × 10 pcs / 5 × 10 pcs\nPar paquet | 10 pcs\nNombre de paquets | 10 / 5\nTotal par carton | 100 pcs / 50 pcs\nConvient pour | Traiteur · restaurant"
    },
    "en": {
-    "title": "Catering box"
+    "title": "Catering box",
+    "specs": "Packaging | 10 × 10 pcs / 5 × 10 pcs\nPer pack | 10 pcs\nNumber of packs | 10 / 5\nTotal per box | 100 pcs / 50 pcs\nSuitable for | Catering · restaurant"
+   },
+   "nl": {
+    "specs": "Verpakking | 10 × 10 st. / 5 × 10 st.\nPer pakje | 10 st.\nAantal pakjes | 10 / 5\nTotaal per doos | 100 st. / 50 st.\nGeschikt voor | Catering · restaurant"
    }
   },
   "witte-plastic-draagtassen-14-9-um-500-st": {
    "fr": {
-    "title": "Sacs plastique blancs 14,9 µm – 500 pcs"
+    "title": "Sacs plastique blancs 14,9 µm – 500 pcs",
+    "specs": "Épaisseur | 14.9 µm\nType | Sac à poignées\nConditionnement | Carton de 500 pcs\nPar paquet | 500 pcs\nTotal par carton | 500 pcs\nConvient pour | Commerce · supermarché · emporter & livraison · restaurant · snack · traiteur"
    },
    "en": {
-    "title": "White plastic carrier bags 14.9 µm – 500 pcs"
+    "title": "White plastic carrier bags 14.9 µm – 500 pcs",
+    "specs": "Thickness | 14.9 µm\nType | Carrier bag with handles\nPackaging | Box of 500 pcs\nPer pack | 500 pcs\nTotal per box | 500 pcs\nSuitable for | Retail · supermarket · takeaway & delivery · restaurant · snack bar · catering"
+   },
+   "nl": {
+    "specs": "Dikte | 14.9 µm\nType | Draagtas met handvatten\nVerpakking | Doos van 500 st.\nPer pakje | 500 st.\nTotaal per doos | 500 st.\nGeschikt voor | Retail · supermarket · afhaal & levering · restaurant · snackbar · catering"
    }
   },
   "witte-plastic-draagtassen-14-8-um-1000-st": {
    "fr": {
-    "title": "Sacs plastique blancs 14,8 µm – 1000 pcs"
+    "title": "Sacs plastique blancs 14,8 µm – 1000 pcs",
+    "specs": "Épaisseur | 14.8 µm\nType | Sac à poignées\nConditionnement | Carton de 1000 pcs\nPar paquet | 1000 pcs\nTotal par carton | 1000 pcs\nConvient pour | Commerce · supermarché · emporter & livraison · restaurant · snack · traiteur"
    },
    "en": {
-    "title": "White plastic carrier bags 14.8 µm – 1000 pcs"
+    "title": "White plastic carrier bags 14.8 µm – 1000 pcs",
+    "specs": "Thickness | 14.8 µm\nType | Carrier bag with handles\nPackaging | Box of 1000 pcs\nPer pack | 1000 pcs\nTotal per box | 1000 pcs\nSuitable for | Retail · supermarket · takeaway & delivery · restaurant · snack bar · catering"
+   },
+   "nl": {
+    "specs": "Dikte | 14.8 µm\nType | Draagtas met handvatten\nVerpakking | Doos van 1000 st.\nPer pakje | 1000 st.\nTotaal per doos | 1000 st.\nGeschikt voor | Retail · supermarket · afhaal & levering · restaurant · snackbar · catering"
    }
   },
   "pizzadoos-fransia-bedrukt-kraft-zwart": {
    "fr": {
-    "title": "Boîte à pizza Fransia imprimée, kraft & noir"
+    "title": "Boîte à pizza Fransia imprimée, kraft & noir",
+    "specs": "Impression | Imprimé illustration pizza\nConditionnement | 100 pcs / 50 pcs\nPar paquet | 100 pcs / 50 pcs\nTotal par carton | 100 pcs / 50 pcs\nConvient pour | Restaurant · emporter & livraison · traiteur"
    },
    "en": {
-    "title": "Printed Fransia pizza box, kraft & black"
+    "title": "Printed Fransia pizza box, kraft & black",
+    "specs": "Print | Printed pizza design\nPackaging | 100 pcs / 50 pcs\nPer pack | 100 pcs / 50 pcs\nTotal per box | 100 pcs / 50 pcs\nSuitable for | Restaurant · takeaway & delivery · catering"
+   },
+   "nl": {
+    "specs": "Opdruk | Bedrukt met pizza-illustratie\nVerpakking | 100 st. / 50 st.\nPer pakje | 100 st. / 50 st.\nTotaal per doos | 100 st. / 50 st.\nGeschikt voor | Restaurant · afhaal & levering · catering"
    }
   },
   "kraft-soepbeker-115-mm-10-x-50-st": {
    "fr": {
-    "title": "Pot à soupe kraft 115 mm – 10 × 50 pcs"
+    "title": "Pot à soupe kraft 115 mm – 10 × 50 pcs",
+    "specs": "Diamètre | 115 mm\nConditionnement | Carton de 10 × 50 pcs\nPar paquet | 50 pcs\nNombre de paquets | 10\nTotal par carton | 500 pcs\nConvient pour | Plats chauds · emporter & livraison · restaurant"
    },
    "en": {
-    "title": "Kraft soup cup 115 mm – 10 × 50 pcs"
+    "title": "Kraft soup cup 115 mm – 10 × 50 pcs",
+    "specs": "Diameter | 115 mm\nPackaging | Box of 10 × 50 pcs\nPer pack | 50 pcs\nNumber of packs | 10\nTotal per box | 500 pcs\nSuitable for | Hot food · takeaway & delivery · restaurant"
+   },
+   "nl": {
+    "specs": "Diameter | 115 mm\nVerpakking | Doos van 10 × 50 st.\nPer pakje | 50 st.\nAantal pakjes | 10\nTotaal per doos | 500 st.\nGeschikt voor | Warme gerechten · afhaal & levering · restaurant"
    }
   },
   "transparant-deksel-185-mm-voor-kommen": {
    "fr": {
-    "title": "Couvercle transparent 185 mm pour bols"
+    "title": "Couvercle transparent 185 mm pour bols",
+    "specs": "Compatible avec | 1100ml / 1300ml\nPar paquet | 50 pcs\nConditionnement | 6 × 50 pcs\nTotal par carton | 300 pcs"
    },
    "en": {
-    "title": "Clear 185 mm lid for bowls"
+    "title": "Clear 185 mm lid for bowls",
+    "specs": "Fits | 1100ml / 1300ml\nPer pack | 50 pcs\nPackaging | 6 × 50 pcs\nTotal per box | 300 pcs"
+   },
+   "nl": {
+    "specs": "Past op | 1100ml / 1300ml\nPer pakje | 50 st.\nVerpakking | 6 × 50 st.\nTotaal per doos | 300 st."
    }
   },
   "kraft-kom-185-mm-6-x-50-st": {
    "fr": {
-    "title": "Bol kraft 185 mm – 6 × 50 pcs"
+    "title": "Bol kraft 185 mm – 6 × 50 pcs",
+    "specs": "Forme | Rond\nDiamètre | 185 mm\nConditionnement | Carton de 6 × 50 pcs\nPar paquet | 50 pcs\nNombre de paquets | 6\nTotal par carton | 300 pcs\nConvient pour | Plats froids / frais · restaurant · emporter & livraison"
    },
    "en": {
-    "title": "Kraft bowl 185 mm – 6 × 50 pcs"
+    "title": "Kraft bowl 185 mm – 6 × 50 pcs",
+    "specs": "Shape | Round\nDiameter | 185 mm\nPackaging | Box of 6 × 50 pcs\nPer pack | 50 pcs\nNumber of packs | 6\nTotal per box | 300 pcs\nSuitable for | Cold / fresh food · restaurant · takeaway & delivery"
+   },
+   "nl": {
+    "specs": "Vorm | Rond\nDiameter | 185 mm\nVerpakking | Doos van 6 × 50 st.\nPer pakje | 50 st.\nAantal pakjes | 6\nTotaal per doos | 300 st.\nGeschikt voor | Koud / vers eten · restaurant · afhaal & levering"
    }
   },
   "pet-deksel-voor-kraft-saladekommen": {
    "fr": {
-    "title": "Couvercle PET pour saladiers kraft"
+    "title": "Couvercle PET pour saladiers kraft",
+    "specs": "Forme | Rond · dôme\nCompatible avec | Saladier kraft 500 / 750 / 1000 ml\nConditionnement | Carton de 6 × 50 pcs\nPar paquet | 50 pcs\nNombre de paquets | 6\nTotal par carton | 300 pcs\nConvient pour | Plats froids / frais · restaurant · emporter & livraison"
    },
    "en": {
-    "title": "PET lid for kraft salad bowls"
+    "title": "PET lid for kraft salad bowls",
+    "specs": "Shape | Round · dome\nFits | Kraft salad bowl 500 / 750 / 1000 ml\nPackaging | Box of 6 × 50 pcs\nPer pack | 50 pcs\nNumber of packs | 6\nTotal per box | 300 pcs\nSuitable for | Cold / fresh food · restaurant · takeaway & delivery"
+   },
+   "nl": {
+    "specs": "Vorm | Rond · koepel\nPast op | Kraft saladekom 500 / 750 / 1000 ml\nVerpakking | Doos van 6 × 50 st.\nPer pakje | 50 st.\nAantal pakjes | 6\nTotaal per doos | 300 st.\nGeschikt voor | Koud / vers eten · restaurant · afhaal & levering"
    }
   },
   "kraft-saladekom-150-mm-6-x-50-st": {
    "fr": {
-    "title": "Saladier kraft 150 mm – 6 × 50 pcs"
+    "title": "Saladier kraft 150 mm – 6 × 50 pcs",
+    "specs": "Forme | Rond\nDiamètre | 150 mm\nContenance | 500 ml · 750 ml · 1000 ml\nConditionnement | Carton de 6 × 50 pcs\nPar paquet | 50 pcs\nNombre de paquets | 6\nTotal par carton | 300 pcs\nConvient pour | Plats froids / frais · restaurant · emporter & livraison"
    },
    "en": {
-    "title": "Kraft salad bowl 150 mm – 6 × 50 pcs"
+    "title": "Kraft salad bowl 150 mm – 6 × 50 pcs",
+    "specs": "Shape | Round\nDiameter | 150 mm\nCapacity | 500 ml · 750 ml · 1000 ml\nPackaging | Box of 6 × 50 pcs\nPer pack | 50 pcs\nNumber of packs | 6\nTotal per box | 300 pcs\nSuitable for | Cold / fresh food · restaurant · takeaway & delivery"
+   },
+   "nl": {
+    "specs": "Vorm | Rond\nDiameter | 150 mm\nInhoud | 500 ml · 750 ml · 1000 ml\nVerpakking | Doos van 6 × 50 st.\nPer pakje | 50 st.\nAantal pakjes | 6\nTotaal per doos | 300 st.\nGeschikt voor | Koud / vers eten · restaurant · afhaal & levering"
    }
   },
   "papieren-draagtassen-met-handvat-250-st": {
    "fr": {
-    "title": "Sacs en papier avec poignées – 250 pcs"
+    "title": "Sacs en papier avec poignées – 250 pcs",
+    "specs": "Type | Sac à fond plat\nPoignées | Poignées plates\nConditionnement | Carton de 250 pcs\nPar paquet | 250 pcs\nTotal par carton | 250 pcs\nConvient pour | Boulangerie · commerce de détail · restaurant"
    },
    "en": {
-    "title": "Paper carrier bags with handles – 250 pcs"
+    "title": "Paper carrier bags with handles – 250 pcs",
+    "specs": "Type | Block-bottom bag\nHandles | Flat handles\nPackaging | Box of 250 pcs\nPer pack | 250 pcs\nTotal per box | 250 pcs\nSuitable for | Bakery · retail · restaurant"
+   },
+   "nl": {
+    "specs": "Type | Blokbodemzak\nHandvatten | Platte handvatten\nVerpakking | Doos van 250 st.\nPer pakje | 250 st.\nTotaal per doos | 250 st.\nGeschikt voor | Bakkerij · retail / supermarkt · restaurant"
    }
   }
  },
@@ -458,13 +598,19 @@
      "name": "Gobelets & couvercles",
      "desc": "Gobelets à café en kraft ou carton blanc, gobelets frappé transparents et coupes à dessert. Prix par carton, HTVA.",
      "h1": "Gobelets à café jetables en gros",
-     "faq": "Quel gobelet pour un cappuccino ? | Un gobelet de 300 cc (10–12 oz) est la norme pour cappuccino et latte.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25."
+     "faq": "Quel gobelet pour un cappuccino ? | Un gobelet de 300 cc (10–12 oz) est la norme pour cappuccino et latte.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25.",
+     "bottom_content": "<h2>Des gobelets à café pour votre commerce</h2><p>Un bon gobelet est rigide, garde la boisson chaude et ne fuit pas. Choisissez le kraft brun pour un look naturel, ou le carton blanc, facile à imprimer.</p><h2>Quelle taille choisir ?</h2><p>80 à 120 cc pour l'espresso. 180 à 220 cc pour le café et le thé. 300 à 350 cc pour le cappuccino et le latte. 400 cc et plus pour un grand latte ou un café glacé.</p><h2>Boissons froides et desserts</h2><p>Pour frappés, smoothies et cafés glacés, prenez des gobelets PET avec couvercle dôme. Les coupes sur pied conviennent au tiramisu et aux mousses.</p><h2>Avantageux au carton</h2><p>Les gobelets sont livrés par carton, souvent 1.000 pièces. Dès 5 cartons, la remise dégressive s'applique.</p>"
     },
     "en": {
      "name": "Cups & lids",
      "desc": "Coffee cups in kraft or white board, clear frappé cups and dessert cups. All prices per box, excl. VAT.",
      "h1": "Buy disposable coffee cups by the box",
-     "faq": "Which cup suits a cappuccino? | A 300 cc (10–12 oz) cup is the standard for cappuccino and latte.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25."
+     "faq": "Which cup suits a cappuccino? | A 300 cc (10–12 oz) cup is the standard for cappuccino and latte.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25.",
+     "bottom_content": "<h2>Coffee cups to go for your business</h2><p>A good cup feels sturdy, keeps coffee hot and doesn't leak. Choose natural kraft for a sustainable look, or white board that is easy to print.</p><h2>Which cup size do you need?</h2><p>80 to 120 cc for espresso. 180 to 220 cc for regular coffee and tea. 300 to 350 cc for cappuccino and latte. 400 cc and up for a large latte or iced coffee.</p><h2>Cold drinks and desserts</h2><p>For frappés, smoothies and iced coffee choose clear PET cups with a dome lid. Stemmed dessert cups work for tiramisu, mousse and fruit salad.</p><h2>Better value per box</h2><p>Cups ship per box, usually 1,000 pieces. From 5 boxes you get a volume discount that grows with the quantity.</p>"
+    },
+    "nl": {
+     "faq": "Welke koffiebeker past bij een cappuccino? | Een beker van 300 cc (10–12 oz) is de standaard voor cappuccino en latte.\nZijn de prijzen inclusief btw? | We tonen prijzen excl. btw, met de prijs incl. 21% btw eronder. Met de knop bovenaan wissel je de weergave.\nHoe werkt de staffelkorting? | Hoe meer dozen van hetzelfde product, hoe lager de prijs: −4% vanaf 5 dozen, −8% vanaf 10 en −12% vanaf 25.",
+     "bottom_content": "<h2>Koffiebekers to go voor je zaak</h2><p>Een goede koffiebeker voelt stevig aan, houdt je koffie warm en lekt niet. Onze kartonnen koffiebekers hebben een binnenlaag die warme dranken goed vasthoudt. Kies natuurlijk kraftbruin voor een duurzame uitstraling, of wit karton dat je makkelijk laat bedrukken.</p><h2>Welke maat koffiebeker heb je nodig?</h2><p>80 tot 120 cc voor espresso. 180 tot 220 cc voor standaard koffie en thee. 300 tot 350 cc voor cappuccino en latte. 400 cc en meer voor een grote latte of ijskoffie.</p><h2>Koude dranken en desserts</h2><p>Voor frappés, smoothies en ijskoffie kies je transparante PET-bekers met koepeldeksel. Dessertbekers op voet gebruik je voor tiramisu, mousse en fruitsalade in de toonbank.</p><h2>Voordelig per doos</h2><p>Alle bekers worden per doos geleverd, meestal 1.000 stuks. Vanaf 5 dozen krijg je staffelkorting, en die stijgt mee met de hoeveelheid.</p>"
     }
    },
    "foodboxen": {
@@ -472,13 +618,19 @@
      "name": "Boîtes repas & barquettes",
      "desc": "Barquettes repas, boîtes micro-ondables et contenants avec couvercle pour la vente à emporter, la livraison et la boucherie.",
      "h1": "Emballages à emporter & barquettes repas",
-     "faq": "Ces barquettes vont-elles au micro-ondes ? | Les barquettes en PP sont micro-ondables. Voir la fiche produit.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25."
+     "faq": "Ces barquettes vont-elles au micro-ondes ? | Les barquettes en PP sont micro-ondables. Voir la fiche produit.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25.",
+     "bottom_content": "<h2>Pour la vente à emporter et la livraison</h2><p>Une barquette doit être rigide, bien fermer et passer au micro-ondes. Nos barquettes PP sont micro-ondables, les modèles transparents mettent votre plat en valeur.</p><h2>Pour bouchers et traiteurs</h2><p>Les barquettes boucherie en PP gardent viandes et salades fraîches en vitrine. Elles sont empilables et livrées par carton.</p>"
     },
     "en": {
      "name": "Food boxes & containers",
      "desc": "Meal containers, microwave boxes and lidded containers for takeaway, delivery and butchers.",
      "h1": "Takeaway containers & meal boxes",
-     "faq": "Are these containers microwave safe? | PP containers are microwave safe. Check the specifications on the product page.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25."
+     "faq": "Are these containers microwave safe? | PP containers are microwave safe. Check the specifications on the product page.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25.",
+     "bottom_content": "<h2>Containers for takeaway and delivery</h2><p>A takeaway box must be sturdy, close well and go in the microwave. Our PP containers are microwave safe and clear containers show off your dish.</p><h2>For butchers and caterers</h2><p>PP butcher trays keep meat, salads and prepared dishes fresh in the display. They stack and ship per box.</p>"
+    },
+    "nl": {
+     "faq": "Kunnen deze bakken in de microgolf? | De bakken in PP kunnen in de microgolf. Bekijk de specificaties op de productpagina.\nZijn de prijzen inclusief btw? | We tonen prijzen excl. btw, met de prijs incl. 21% btw eronder. Met de knop bovenaan wissel je de weergave.\nHoe werkt de staffelkorting? | Hoe meer dozen van hetzelfde product, hoe lager de prijs: −4% vanaf 5 dozen, −8% vanaf 10 en −12% vanaf 25.",
+     "bottom_content": "<h2>Bakken voor afhaal en levering</h2><p>Voor afhaal wil je een bak die stevig is, goed sluit en in de microgolf kan. Onze bakken in PP gaan in de microgolf, transparante containers tonen je gerecht in de toonbank en bakken met vakken houden rijst, groenten en saus gescheiden.</p><h2>Voor beenhouwers en traiteurs</h2><p>Beenhouwersbakken en -schalen in PP houden vlees, salades en bereidingen vers en netjes in de toonbank. Ze zijn stapelbaar en worden per doos geleverd.</p>"
     }
    },
    "soep-salade": {
@@ -486,13 +638,19 @@
      "name": "Soupe & salade",
      "desc": "Pots à soupe et bols en kraft, saladiers transparents et couvercles assortis. Pour soupes, pâtes, poke et salades à emporter.",
      "h1": "Pots à soupe & saladiers avec couvercle",
-     "faq": "Quel couvercle pour mon bol ? | Choisissez le couvercle du même diamètre : 115, 150 ou 185 mm.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25."
+     "faq": "Quel couvercle pour mon bol ? | Choisissez le couvercle du même diamètre : 115, 150 ou 185 mm.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25.",
+     "bottom_content": "<h2>La soupe à emporter</h2><p>Les pots kraft avec couvercle gardent la soupe chaude et conviennent aussi aux pâtes et nouilles.</p><h2>Salades et poke bowls</h2><p>Choisissez un saladier transparent ou un bol kraft avec couvercle PET pour que le client voie son plat. Prenez toujours le couvercle du même diamètre.</p>"
     },
     "en": {
      "name": "Soup & salad",
      "desc": "Kraft soup cups and bowls, clear salad containers and matching lids. For soup, pasta, poke and salads to go.",
      "h1": "Soup cups & salad bowls with lids",
-     "faq": "Which lid fits my bowl? | Choose the lid with the same diameter as the bowl: 115, 150 or 185 mm.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25."
+     "faq": "Which lid fits my bowl? | Choose the lid with the same diameter as the bowl: 115, 150 or 185 mm.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25.",
+     "bottom_content": "<h2>Soup to go</h2><p>Kraft soup cups with lids keep soup hot and also work for pasta and noodles.</p><h2>Salads and poke bowls</h2><p>Pick a clear container or a kraft bowl with a PET lid so customers see what they buy. Always choose the lid with the same diameter as the bowl.</p>"
+    },
+    "nl": {
+     "faq": "Welk deksel past op mijn kom? | Kies het deksel met dezelfde diameter als de kom: 115, 150 of 185 mm.\nZijn de prijzen inclusief btw? | We tonen prijzen excl. btw, met de prijs incl. 21% btw eronder. Met de knop bovenaan wissel je de weergave.\nHoe werkt de staffelkorting? | Hoe meer dozen van hetzelfde product, hoe lager de prijs: −4% vanaf 5 dozen, −8% vanaf 10 en −12% vanaf 25.",
+     "bottom_content": "<h2>Soep to go</h2><p>Kraft soepbekers met deksel houden soep warm en zijn ook geschikt voor pasta en noedels. De ronde soepkommen in transparant plastic kunnen in de microgolf.</p><h2>Salades en poke bowls</h2><p>Kies een transparante bak of een kraft kom met PET-deksel, zodat je klant meteen ziet wat hij koopt. Kies altijd het deksel met dezelfde diameter als de kom.</p>"
     }
    },
    "pizza-taart": {
@@ -500,13 +658,19 @@
      "name": "Pizza & pâtisserie",
      "desc": "Boîtes à pizza robustes en double kraft et boîtes à pâtisserie pour pizzerias et boulangeries.",
      "h1": "Boîtes à pizza & boîtes à gâteaux",
-     "faq": "Quelle taille de boîte à pizza ? | Diamètre de la pizza plus 1 à 2 cm. Une pizza de 30 cm va dans une boîte de 31 ou 32 cm.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25."
+     "faq": "Quelle taille de boîte à pizza ? | Diamètre de la pizza plus 1 à 2 cm. Une pizza de 30 cm va dans une boîte de 31 ou 32 cm.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25.",
+     "bottom_content": "<h2>La bonne boîte à pizza</h2><p>Une boîte en double kraft garde la chaleur et ne s'affaisse pas, même empilée dans le sac de livraison.</p><h2>Gâteaux et pâtisseries</h2><p>Utilisez des boîtes avec couvercle pour que la décoration reste intacte jusque chez le client.</p>"
     },
     "en": {
      "name": "Pizza & cake",
      "desc": "Sturdy double-kraft pizza boxes and cake boxes for pizzerias, bakeries and patisseries.",
      "h1": "Pizza boxes & cake boxes",
-     "faq": "Which pizza box size do I need? | Take your pizza diameter plus 1 to 2 cm. A 30 cm pizza fits a 31 or 32 cm box.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25."
+     "faq": "Which pizza box size do I need? | Take your pizza diameter plus 1 to 2 cm. A 30 cm pizza fits a 31 or 32 cm box.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25.",
+     "bottom_content": "<h2>The right pizza box</h2><p>A double-kraft pizza box holds heat and doesn't sag, even when stacked in a delivery bag.</p><h2>Cakes and pastries</h2><p>Use boxes with lids so decorations stay intact all the way to your customer.</p>"
+    },
+    "nl": {
+     "faq": "Welke maat pizzadoos heb ik nodig? | Neem de diameter van je pizza plus 1 à 2 cm. Een pizza van 30 cm past in een doos van 31 of 32 cm.\nZijn de prijzen inclusief btw? | We tonen prijzen excl. btw, met de prijs incl. 21% btw eronder. Met de knop bovenaan wissel je de weergave.\nHoe werkt de staffelkorting? | Hoe meer dozen van hetzelfde product, hoe lager de prijs: −4% vanaf 5 dozen, −8% vanaf 10 en −12% vanaf 25.",
+     "bottom_content": "<h2>De juiste pizzadoos</h2><p>Een pizzadoos van dubbel kraft houdt de warmte vast en zakt niet in, ook niet als je dozen stapelt in de bezorgtas. Kies de maat van je pizza plus een paar centimeter.</p><h2>Taart en gebak</h2><p>Voor taartpunten en gebak gebruik je dozen met deksel, zodat de decoratie heel blijft tot bij je klant.</p>"
     }
    },
    "zakken-folie": {
@@ -514,13 +678,19 @@
      "name": "Sacs & films",
      "desc": "Sacs en papier et en plastique, papier ingraissable et film étirable avec boîte distributrice.",
      "h1": "Sacs papier, sacs cabas & film",
-     "faq": "Quel poids pour un sac en papier ? | Nos sacs à fond plat et poignées plates portent facilement plusieurs barquettes.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25."
+     "faq": "Quel poids pour un sac en papier ? | Nos sacs à fond plat et poignées plates portent facilement plusieurs barquettes.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25.",
+     "bottom_content": "<h2>Sacs cabas</h2><p>Les sacs en papier à poignées donnent une belle image à vos commandes. Les sacs plastique sont avantageux pour les gros volumes.</p><h2>En cuisine</h2><p>Le film étirable avec boîte distributrice et le papier ingraissable servent tous les jours en cuisine.</p>"
     },
     "en": {
      "name": "Bags & film",
      "desc": "Paper and plastic carrier bags, greaseproof paper and cling film with cutter box.",
      "h1": "Paper bags, carrier bags & cling film",
-     "faq": "How much can a paper bag carry? | Our block-bottom bags with flat handles easily carry several meal boxes.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25."
+     "faq": "How much can a paper bag carry? | Our block-bottom bags with flat handles easily carry several meal boxes.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25.",
+     "bottom_content": "<h2>Carrier bags</h2><p>Paper bags with handles make takeaway orders look neat. Plastic carrier bags are good value for large volumes.</p><h2>In the kitchen</h2><p>Cling film with a cutter box and greaseproof paper are daily essentials behind the scenes.</p>"
+    },
+    "nl": {
+     "faq": "Hoeveel kan een papieren draagtas dragen? | Onze blokbodemzakken met platte handvatten dragen makkelijk meerdere maaltijdbakken.\nZijn de prijzen inclusief btw? | We tonen prijzen excl. btw, met de prijs incl. 21% btw eronder. Met de knop bovenaan wissel je de weergave.\nHoe werkt de staffelkorting? | Hoe meer dozen van hetzelfde product, hoe lager de prijs: −4% vanaf 5 dozen, −8% vanaf 10 en −12% vanaf 25.",
+     "bottom_content": "<h2>Draagtassen</h2><p>Papieren zakken met handvat geven je afhaalbestelling een verzorgde look en dragen het gewicht van meerdere bakken. Plastic draagtassen zijn voordelig voor grote volumes.</p><h2>In de keuken</h2><p>Huishoudfolie met snijbox en vetvrij papier gebruik je dagelijks achter de schermen om bereidingen af te dekken en in te pakken.</p>"
     }
    },
    "catering-aluminium": {
@@ -528,13 +698,19 @@
      "name": "Traiteur & aluminium",
      "desc": "Plats et papier aluminium, plateaux traiteur noirs avec couvercle transparent et boîtes traiteur.",
      "h1": "Barquettes aluminium & plateaux traiteur",
-     "faq": "Les plats en aluminium vont-ils au four ? | Oui, ils vont au four. Pas au micro-ondes.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25."
+     "faq": "Les plats en aluminium vont-ils au four ? | Oui, ils vont au four. Pas au micro-ondes.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25.",
+     "bottom_content": "<h2>L'aluminium pour le four</h2><p>Les plats en aluminium vont au four et gardent les plats chauds pendant le transport.</p><h2>Plateaux pour buffets</h2><p>Les plateaux noirs avec couvercle transparent sont parfaits pour buffets, sandwiches et zakouskis.</p>"
     },
     "en": {
      "name": "Catering & aluminium",
      "desc": "Aluminium trays and foil, black catering platters with clear lids and catering boxes.",
      "h1": "Aluminium trays & catering platters",
-     "faq": "Can aluminium trays go in the oven? | Yes, aluminium trays are oven safe. Not for the microwave.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25."
+     "faq": "Can aluminium trays go in the oven? | Yes, aluminium trays are oven safe. Not for the microwave.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25.",
+     "bottom_content": "<h2>Aluminium for the oven</h2><p>Aluminium trays are oven safe and keep food warm during transport.</p><h2>Platters for buffets</h2><p>Black catering platters with clear lids are made for buffets, sandwiches and finger food.</p>"
+    },
+    "nl": {
+     "faq": "Mogen aluminium schalen in de oven? | Ja, aluminium schalen zijn ovenvast. Niet geschikt voor de microgolf.\nZijn de prijzen inclusief btw? | We tonen prijzen excl. btw, met de prijs incl. 21% btw eronder. Met de knop bovenaan wissel je de weergave.\nHoe werkt de staffelkorting? | Hoe meer dozen van hetzelfde product, hoe lager de prijs: −4% vanaf 5 dozen, −8% vanaf 10 en −12% vanaf 25.",
+     "bottom_content": "<h2>Aluminium voor de oven</h2><p>Aluminium schalen gaan in de oven en houden gerechten warm tijdens transport. Aluminiumfolie van 14 micron is stevig genoeg voor dagelijks gebruik.</p><h2>Cateringschalen voor buffetten</h2><p>Zwarte cateringschalen met een transparant deksel gebruik je voor buffetten, broodjes en hapjes. Het deksel beschermt de presentatie tijdens het vervoer.</p>"
     }
    },
    "servies-afhaal": {
@@ -542,13 +718,19 @@
      "name": "Vaisselle jetable",
      "desc": "Assiettes à compartiments et vaisselle jetable pour la vente à emporter, le traiteur et les événements.",
      "h1": "Assiettes & vaisselle jetables",
-     "faq": "Combien d'assiettes par carton ? | 800 pièces : 8 paquets de 100.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25."
+     "faq": "Combien d'assiettes par carton ? | 800 pièces : 8 paquets de 100.\nLes prix sont-ils TVAC ? | Nous affichons les prix HTVA, avec le prix TVAC 21% en dessous. Le bouton en haut change l'affichage.\nComment fonctionne la remise dégressive ? | Plus vous prenez de cartons du même produit, plus le prix baisse : −4% dès 5, −8% dès 10, −12% dès 25.",
+     "bottom_content": "<h2>Vaisselle jetable</h2><p>Les assiettes à compartiments séparent les éléments du repas, idéal pour le traiteur, les cantines et les événements.</p>"
     },
     "en": {
      "name": "Tableware",
      "desc": "Plates with compartments and other disposable tableware for takeaway, catering and events.",
      "h1": "Disposable plates & tableware",
-     "faq": "How many plates are in a box? | 800 pieces: 8 packs of 100.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25."
+     "faq": "How many plates are in a box? | 800 pieces: 8 packs of 100.\nDo prices include VAT? | We show prices excl. VAT, with the price incl. 21% VAT below. The switch at the top changes the display.\nHow does the volume discount work? | The more boxes of the same product, the lower the price: −4% from 5 boxes, −8% from 10 and −12% from 25.",
+     "bottom_content": "<h2>Disposable tableware</h2><p>Plates with compartments keep meal parts separate, handy for catering, canteens and events.</p>"
+    },
+    "nl": {
+     "faq": "Hoeveel borden zitten er in een doos? | 800 stuks: 8 pakken van 100.\nZijn de prijzen inclusief btw? | We tonen prijzen excl. btw, met de prijs incl. 21% btw eronder. Met de knop bovenaan wissel je de weergave.\nHoe werkt de staffelkorting? | Hoe meer dozen van hetzelfde product, hoe lager de prijs: −4% vanaf 5 dozen, −8% vanaf 10 en −12% vanaf 25.",
+     "bottom_content": "<h2>Wegwerpservies</h2><p>Borden met vakken houden de onderdelen van een maaltijd gescheiden en zijn handig voor catering, kantines en evenementen.</p>"
     }
    },
    "koffie": {

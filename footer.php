@@ -19,7 +19,12 @@ $sc = trim( (string) ish_mod( 'newsletter_shortcode' ) );
 	<?php endif; ?>
 	<div class="w fc">
 		<div class="ft-c">
-			<a class="flogo" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php ish_logo(); ?></a>
+			<a class="flogo" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>">
+				<?php
+				$lid = get_theme_mod( 'custom_logo' );
+				echo $lid ? wp_get_attachment_image( $lid, 'medium', false, array( 'alt' => get_bloginfo( 'name' ), 'loading' => 'lazy' ) ) : '<img src="' . esc_url( ISH_URI . '/assets/img/logo.png' ) . '" width="69" height="64" alt="' . esc_attr( get_bloginfo( 'name' ) ) . '" loading="lazy">'; // phpcs:ignore WordPress.Security.EscapeOutput
+				?>
+			</a>
 			<span><?php echo esc_html( get_bloginfo( 'description' ) ); ?></span>
 			<?php if ( ish_mod( 'address' ) ) : ?>
 				<address><?php echo nl2br( esc_html( (string) ish_mod( 'address' ) ) ); // phpcs:ignore ?></address>

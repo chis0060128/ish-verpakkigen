@@ -25,27 +25,27 @@ msgstr ""
 msgid "Nothing found."
 msgstr ""
 
-#: footer.php:37 inc/b2b-checkout.php:251
+#: footer.php:42 inc/b2b-checkout.php:251
 msgid "VAT"
 msgstr ""
 
-#: footer.php:54
+#: footer.php:59
 msgid "Products"
 msgstr ""
 
-#: footer.php:69
+#: footer.php:74
 msgid "By business"
 msgstr ""
 
-#: footer.php:80 header.php:36
+#: footer.php:85 header.php:36
 msgid "Customer service"
 msgstr ""
 
-#: footer.php:93
+#: footer.php:98
 msgid "About ISH"
 msgstr ""
 
-#: footer.php:104
+#: footer.php:109 inc/filters.php:268
 msgid "Best price guarantee"
 msgstr ""
 
@@ -105,33 +105,215 @@ msgstr ""
 msgid "Shop by business"
 msgstr ""
 
+#: header.php:91
+msgctxt "menu bar: logo printing"
+msgid "Print"
+msgstr ""
+
 #: header.php:93
 msgid "Menu"
 msgstr ""
 
-#: woocommerce/archive-product.php:72
+#: woocommerce/archive-product.php:76
 msgid "Sub-categories"
 msgstr ""
 
-#: woocommerce/archive-product.php:81 template-parts/home/categories.php:26
-#: inc/mega-menu.php:186
-#, php-format
-msgid "%d product"
-msgid_plural "%d products"
-msgstr[0] ""
-msgstr[1] ""
-
-#: woocommerce/archive-product.php:94 inc/filters.php:175
+#: woocommerce/archive-product.php:93 inc/filters.php:183
 msgid "Filter"
 msgstr ""
 
-#: woocommerce/archive-product.php:124
-#, php-format
-msgid "Questions about %s"
+#: woocommerce/archive-product.php:153
+#: woocommerce/content-single-product.php:314 template-parts/help.php:19
+#: inc/term-meta.php:35 inc/lang.php:701
+msgid "Frequently asked questions"
 msgstr ""
 
-#: template-parts/help.php:19 inc/term-meta.php:35 inc/lang.php:701
-msgid "Frequently asked questions"
+#: woocommerce/archive-product.php:160
+msgid "Popular in these sectors"
+msgstr ""
+
+#: woocommerce/archive-product.php:167
+msgid "Other categories"
+msgstr ""
+
+#: woocommerce/content-single-product.php:59
+#, php-format
+msgid ""
+"%1$s from ISH Verpakkingen, delivered by the box (%2$s pcs). Choose the size"
+" and number of boxes: from %3$d boxes you automatically get a volume "
+"discount."
+msgstr ""
+
+#: woocommerce/content-single-product.php:61
+#, php-format
+msgid ""
+"%1$s from ISH Verpakkingen, delivered by the box. Choose the size and number"
+" of boxes: from %2$d boxes you automatically get a volume discount."
+msgstr ""
+
+#: woocommerce/content-single-product.php:113
+msgid "Item no."
+msgstr ""
+
+#: woocommerce/content-single-product.php:124
+#, php-format
+msgid "Choose your %s:"
+msgstr ""
+
+#: woocommerce/content-single-product.php:158
+msgid "per box excl. VAT"
+msgstr ""
+
+#: woocommerce/content-single-product.php:158
+msgid "per box incl. VAT"
+msgstr ""
+
+#: woocommerce/content-single-product.php:159 inc/assets.php:54
+#, php-format
+msgid "incl. 21% VAT"
+msgstr ""
+
+#: woocommerce/content-single-product.php:159 inc/assets.php:51
+#: inc/woocommerce.php:214 inc/vat-display.php:56 inc/vat-display.php:102
+msgid "excl. VAT"
+msgstr ""
+
+#: woocommerce/content-single-product.php:164
+msgid "Volume discount per box"
+msgstr ""
+
+#: woocommerce/content-single-product.php:166
+#: woocommerce/content-single-product.php:190
+msgid "Number of boxes"
+msgstr ""
+
+#: woocommerce/content-single-product.php:166 inc/woocommerce.php:351
+msgid "Per box"
+msgstr ""
+
+#: woocommerce/content-single-product.php:166 inc/tiered-pricing.php:195
+msgid "Discount"
+msgstr ""
+
+#: woocommerce/content-single-product.php:189 inc/woocommerce.php:366
+msgid "Fewer"
+msgstr ""
+
+#: woocommerce/content-single-product.php:191 inc/woocommerce.php:372
+msgid "More"
+msgstr ""
+
+#: woocommerce/content-single-product.php:201 inc/woocommerce.php:380
+msgid "Add to cart"
+msgstr ""
+
+#: woocommerce/content-single-product.php:207 inc/assets.php:56
+#, php-format
+msgid "Order %1$d more boxes and pay %2$s%% less per box."
+msgstr ""
+
+#: woocommerce/content-single-product.php:212
+#: woocommerce/content-single-product.php:216 inc/woocommerce.php:130
+msgid "Out of stock"
+msgstr ""
+
+#: woocommerce/content-single-product.php:216 inc/woocommerce.php:127
+msgid "In stock"
+msgstr ""
+
+#: woocommerce/content-single-product.php:219 inc/woocommerce.php:238
+#, php-format
+msgid "Free delivery from %s excl. VAT"
+msgstr ""
+
+#: woocommerce/content-single-product.php:221
+msgid "Large quantity or a pallet?"
+msgstr ""
+
+#: woocommerce/content-single-product.php:221
+msgid "Ask for a pallet price"
+msgstr ""
+
+#: woocommerce/content-single-product.php:225
+msgid "Popular with:"
+msgstr ""
+
+#: woocommerce/content-single-product.php:264
+#: woocommerce/content-single-product.php:266
+msgid "Total per box"
+msgstr ""
+
+#: woocommerce/content-single-product.php:266 inc/woocommerce.php:353
+#, php-format
+msgid "%s pcs"
+msgstr ""
+
+#: woocommerce/content-single-product.php:269 inc/filters.php:195
+msgid "Category"
+msgstr ""
+
+#: woocommerce/content-single-product.php:274
+msgid "Product description"
+msgstr ""
+
+#: woocommerce/content-single-product.php:279 inc/product-fields.php:62
+#: inc/woocommerce.php:268
+msgid "Specifications"
+msgstr ""
+
+#: woocommerce/content-single-product.php:298
+msgid "Often ordered together"
+msgstr ""
+
+#: woocommerce/content-single-product.php:320
+msgid "Can I order a smaller quantity?"
+msgstr ""
+
+#: woocommerce/content-single-product.php:321
+msgid "We sell by the box. That keeps the price per piece as low as possible."
+msgstr ""
+
+#: woocommerce/content-single-product.php:324
+msgid "When will my order be delivered?"
+msgstr ""
+
+#: woocommerce/content-single-product.php:325
+msgid ""
+"In stock and ordered before 2 pm? Then we deliver the next working day in "
+"Belgium."
+msgstr ""
+
+#: woocommerce/content-single-product.php:328
+msgid "Can I have this packaging printed?"
+msgstr ""
+
+#: woocommerce/content-single-product.php:329
+msgid "For many products, yes. Ask for a free quote via Print your logo."
+msgstr ""
+
+#: woocommerce/content-single-product.php:332
+msgid "Do the prices include VAT?"
+msgstr ""
+
+#: woocommerce/content-single-product.php:333
+#, php-format
+msgid ""
+"We show prices excl. VAT, with the price incl. 21% VAT below. The switch at "
+"the top changes the display."
+msgstr ""
+
+#: woocommerce/content-single-product.php:343
+msgid "Reviews"
+msgstr ""
+
+#: woocommerce/content-single-product.php:348
+msgid ""
+"No reviews for this product yet. After every delivery we ask customers for a"
+" review."
+msgstr ""
+
+#: woocommerce/content-single-product.php:350
+msgid "Write a review"
 msgstr ""
 
 #: template-parts/home/why.php:15
@@ -206,7 +388,7 @@ msgstr ""
 msgid "Banner %d"
 msgstr ""
 
-#: template-parts/home/hero.php:93 inc/woocommerce.php:188
+#: template-parts/home/hero.php:93 inc/woocommerce.php:196
 #: inc/mega-menu.php:299 inc/vat-display.php:79
 msgid "from"
 msgstr ""
@@ -218,6 +400,13 @@ msgstr ""
 #: template-parts/home/categories.php:18
 msgid "All products"
 msgstr ""
+
+#: template-parts/home/categories.php:26 inc/mega-menu.php:186
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] ""
+msgstr[1] ""
 
 #: template-parts/home/seo.php:28
 msgid "Popular searches"
@@ -809,7 +998,7 @@ msgstr ""
 msgid "Footer: about ISH and legal"
 msgstr ""
 
-#: inc/product-fields.php:18 inc/product-fields.php:85
+#: inc/product-fields.php:18 inc/product-fields.php:96
 msgid "Pieces per box"
 msgstr ""
 
@@ -851,12 +1040,18 @@ msgstr ""
 msgid "Switch volume discounts off for this product."
 msgstr ""
 
-#: inc/product-fields.php:53 inc/woocommerce.php:252
+#: inc/product-fields.php:53 inc/woocommerce.php:260
 msgid "FAQ"
 msgstr ""
 
 #: inc/product-fields.php:56
 msgid "One per line: Question | Answer. Shown as a tab with FAQ schema."
+msgstr ""
+
+#: inc/product-fields.php:66
+msgid ""
+"One per line: Name | Value. Shown in the specifications table. French and "
+"English versions go in the Translations box."
 msgstr ""
 
 #: inc/admin-setup.php:14 inc/admin-setup.php:14 inc/admin-setup.php:224
@@ -1070,18 +1265,17 @@ msgstr ""
 msgid "you save"
 msgstr ""
 
-#: inc/assets.php:51 inc/woocommerce.php:206 inc/vat-display.php:56
-#: inc/vat-display.php:102
-msgid "excl. VAT"
-msgstr ""
-
-#: inc/assets.php:52 inc/woocommerce.php:206 inc/vat-display.php:56
+#: inc/assets.php:52 inc/woocommerce.php:214 inc/vat-display.php:56
 #: inc/vat-display.php:102
 msgid "incl. VAT"
 msgstr ""
 
 #: inc/assets.php:53
 msgid "Choose a size"
+msgstr ""
+
+#: inc/assets.php:57
+msgid "You get the highest volume discount."
 msgstr ""
 
 #: inc/woocommerce.php:36
@@ -1092,94 +1286,68 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
-#: inc/woocommerce.php:104
+#: inc/woocommerce.php:100
+msgid "Bestseller"
+msgstr ""
+
+#: inc/woocommerce.php:101 inc/woocommerce.php:102 inc/helpers.php:123
+msgid "New"
+msgstr ""
+
+#: inc/woocommerce.php:103 inc/woocommerce.php:104
+msgid "Deal"
+msgstr ""
+
+#: inc/woocommerce.php:112
 #, php-format
 msgid "−%d%%"
 msgstr ""
 
-#: inc/woocommerce.php:106
+#: inc/woocommerce.php:114
 msgid "Sale"
 msgstr ""
 
-#: inc/woocommerce.php:119
+#: inc/woocommerce.php:127
 msgid "Available on backorder"
 msgstr ""
 
-#: inc/woocommerce.php:119
-msgid "In stock"
-msgstr ""
-
-#: inc/woocommerce.php:122
-msgid "Out of stock"
-msgstr ""
-
-#: inc/woocommerce.php:127 inc/mega-menu.php:190
+#: inc/woocommerce.php:135 inc/mega-menu.php:190
 #, php-format
 msgid "Per box: %s pcs"
 msgstr ""
 
-#: inc/woocommerce.php:169
+#: inc/woocommerce.php:177
 msgid "Size"
 msgstr ""
 
-#: inc/woocommerce.php:199
+#: inc/woocommerce.php:207
 #, php-format
 msgid "Add “%s” to your cart"
 msgstr ""
 
-#: inc/woocommerce.php:203
+#: inc/woocommerce.php:211
 msgid "View product"
 msgstr ""
 
-#: inc/woocommerce.php:230
-#, php-format
-msgid "Free delivery from %s excl. VAT"
-msgstr ""
-
-#: inc/woocommerce.php:231
+#: inc/woocommerce.php:239
 msgid "Pay safely with Bancontact, card or bank transfer"
 msgstr ""
 
-#: inc/woocommerce.php:232
+#: inc/woocommerce.php:240
 msgid "Invoice with your VAT number"
 msgstr ""
 
-#: inc/woocommerce.php:260
-msgid "Specifications"
-msgstr ""
-
-#: inc/woocommerce.php:278
+#: inc/woocommerce.php:286
 msgid "Cart"
 msgstr ""
 
-#: inc/woocommerce.php:306
+#: inc/woocommerce.php:314
 msgid "You get free delivery!"
 msgstr ""
 
-#: inc/woocommerce.php:309
+#: inc/woocommerce.php:317
 #, php-format
 msgid "Add %s more (excl. VAT) for free delivery."
-msgstr ""
-
-#: inc/woocommerce.php:343
-msgid "Per box"
-msgstr ""
-
-#: inc/woocommerce.php:345
-#, php-format
-msgid "%s pcs"
-msgstr ""
-
-#: inc/woocommerce.php:358
-msgid "Fewer"
-msgstr ""
-
-#: inc/woocommerce.php:364
-msgid "More"
-msgstr ""
-
-#: inc/woocommerce.php:372
-msgid "Add to cart"
 msgstr ""
 
 #: inc/tiered-pricing.php:109 inc/tiered-pricing.php:124
@@ -1193,10 +1361,6 @@ msgstr ""
 
 #: inc/tiered-pricing.php:195
 msgid "Boxes"
-msgstr ""
-
-#: inc/tiered-pricing.php:195
-msgid "Discount"
 msgstr ""
 
 #: inc/tiered-pricing.php:195
@@ -1221,63 +1385,67 @@ msgstr ""
 msgid "Everything for your type of business on one page"
 msgstr ""
 
-#: inc/filters.php:123 inc/sectors.php:21
+#: inc/filters.php:131 inc/sectors.php:21
 msgid "Business type"
 msgstr ""
 
-#: inc/filters.php:174
+#: inc/filters.php:182
 msgid "Filters"
 msgstr ""
 
-#: inc/filters.php:178
+#: inc/filters.php:186
 msgid "Clear all"
 msgstr ""
 
-#: inc/filters.php:180
+#: inc/filters.php:188
 msgid "Show products"
 msgstr ""
 
-#: inc/filters.php:187
-msgid "Category"
+#: inc/filters.php:206
+msgid "Type"
 msgstr ""
 
-#: inc/filters.php:215
+#: inc/filters.php:235
 msgid "Show more"
 msgstr ""
 
-#: inc/filters.php:223
+#: inc/filters.php:243
 msgid "Availability"
 msgstr ""
 
-#: inc/filters.php:223 inc/filters.php:225
+#: inc/filters.php:243 inc/filters.php:245
 msgid "In stock only"
 msgstr ""
 
-#: inc/filters.php:233
+#: inc/filters.php:253
 msgid "Price per box (€)"
 msgstr ""
 
-#: inc/filters.php:234
+#: inc/filters.php:254
 msgid "Minimum"
 msgstr ""
 
-#: inc/filters.php:234
+#: inc/filters.php:254
 msgid "min"
 msgstr ""
 
-#: inc/filters.php:235
+#: inc/filters.php:255
 msgid "Maximum"
 msgstr ""
 
-#: inc/filters.php:235
+#: inc/filters.php:255
 msgid "max"
 msgstr ""
 
-#: inc/filters.php:236
+#: inc/filters.php:256
 msgid "OK"
 msgstr ""
 
-#: inc/filters.php:273
+#: inc/filters.php:268
+msgid "Cheaper elsewhere in BE or NL? We beat it."
+msgstr ""
+
+#: inc/filters.php:295
 msgid "Clear all filters"
 msgstr ""
 
@@ -1339,10 +1507,6 @@ msgstr ""
 
 #: inc/helpers.php:121
 msgid "Hot or cold, to go"
-msgstr ""
-
-#: inc/helpers.php:123
-msgid "New"
 msgstr ""
 
 #: inc/helpers.php:127
@@ -1623,11 +1787,11 @@ msgstr ""
 msgid "Shop by business: which kinds of horeca businesses use this product."
 msgstr ""
 
-#: inc/sectors.php:211
+#: inc/sectors.php:222
 msgid "View"
 msgstr ""
 
-#: inc/lang.php:587 inc/lang.php:715 inc/lang.php:878
+#: inc/lang.php:587 inc/lang.php:715 inc/lang.php:885
 msgid "Translations (FR / EN)"
 msgstr ""
 
@@ -1665,7 +1829,7 @@ msgstr ""
 msgid "Leave a field empty to show the Dutch text."
 msgstr ""
 
-#: inc/lang.php:879
+#: inc/lang.php:886
 msgid ""
 "Your own texts in French and English. Empty uses the standard translation."
 msgstr ""

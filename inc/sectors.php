@@ -149,6 +149,8 @@ function ish_sector_tile_data( $term ) {
 			'fields'         => 'ids',
 			'posts_per_page' => 12,
 			'no_found_rows'  => true,
+			'orderby'        => 'menu_order date',
+			'order'          => 'ASC',
 			'tax_query'      => array( // phpcs:ignore WordPress.DB.SlowDBQuery
 				array(
 					'taxonomy' => 'ish_sector',
@@ -158,17 +160,26 @@ function ish_sector_tile_data( $term ) {
 			),
 		)
 	);
+	$count = array();
 	foreach ( $ids as $pid ) {
 		$img = (int) get_post_thumbnail_id( $pid );
 		if ( $img && count( $data['imgs'] ) < 3 ) {
 			$data['imgs'][] = $img;
 		}
 		foreach ( wp_get_post_terms( $pid, 'product_cat', array( 'parent' => 0 ) ) as $c ) {
-			if ( ! in_array( $c->name, $data['cats'], true ) && count( $data['cats'] ) < 3 ) {
-				$data['cats'][] = $c->name;
-			}
+			$n           = ish_short_name( $c->name );
+			$count[ $n ] = ( $count[ $n ] ?? 0 ) + 1;
 		}
 	}
+	// Most used categories first, short names ("Foodboxen", "Soep").
+	$names = array_keys( $count );
+	usort(
+		$names,
+		function ( $a, $b ) use ( $count, $names ) {
+			return $count[ $b ] <=> $count[ $a ] ?: array_search( $a, $names, true ) <=> array_search( $b, $names, true );
+		}
+	);
+	$data['cats'] = array_slice( $names, 0, 3 );
 	set_transient( $key, $data, DAY_IN_SECONDS );
 	return $data;
 }
