@@ -84,7 +84,42 @@ function ish_get_sectors( $hide_empty = false ) {
 			'orderby'    => 'name',
 		)
 	);
-	return is_wp_error( $terms ) ? array() : $terms;
+	if ( is_wp_error( $terms ) ) {
+		return array();
+	}
+	// Default sectors keep the order of ish_default_sectors(); others follow by name.
+	$order = array_flip( array_keys( ish_default_sectors() ) );
+	usort(
+		$terms,
+		function ( $a, $b ) use ( $order ) {
+			$x = $order[ $a->slug ] ?? 99;
+			$y = $order[ $b->slug ] ?? 99;
+			return $x === $y ? strcasecmp( $a->name, $b->name ) : $x <=> $y;
+		}
+	);
+	return $terms;
+}
+
+/**
+ * Built-in product photos per default sector, used until the sector has
+ * products with photos (or its own image).
+ *
+ * @param string $slug Sector slug.
+ * @return string[] File names in assets/img/defaults/.
+ */
+function ish_sector_default_imgs( $slug ) {
+	$map = array(
+		'restaurant'   => array( '7808', '7741', '7756' ),
+		'koffiebar'    => array( '7709', '7830', '8334' ),
+		'frituur'      => array( '7741', '7808', '7601' ),
+		'pizzeria'     => array( '7611', '7756', '8334' ),
+		'bakkerij'     => array( '8329', '8334', '8345' ),
+		'traiteur'     => array( '7684', '7677', '7692' ),
+		'beenhouwerij' => array( '7717', '7756', '8345' ),
+		'foodtruck'    => array( '7741', '7830', '7562' ),
+	);
+	$base = preg_replace( '/-\d+$/', '', $slug ); // Translated copies (restaurant-2, …).
+	return isset( $map[ $base ] ) ? $map[ $base ] : array( '7684', '7830', '7756' );
 }
 
 /**
@@ -151,6 +186,11 @@ function ish_sector_tile( $s, $big = true ) {
 	} else {
 		foreach ( $d['imgs'] as $img ) {
 			$thumb .= wp_get_attachment_image( $img, 'woocommerce_thumbnail', false, array( 'alt' => '', 'loading' => 'lazy' ) );
+		}
+	}
+	if ( '' === $thumb ) {
+		foreach ( ish_sector_default_imgs( $s->slug ) as $f ) {
+			$thumb .= '<img src="' . esc_url( ish_default_img( $f . '.webp' ) ) . '" alt="" loading="lazy" width="120" height="120">';
 		}
 	}
 	if ( ! $big ) {
