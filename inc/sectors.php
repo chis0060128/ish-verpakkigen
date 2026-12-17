@@ -107,7 +107,7 @@ function ish_get_sectors( $hide_empty = false ) {
  * @param string $slug Sector slug.
  * @return string[] File names in assets/img/defaults/.
  */
-function ish_sector_default_imgs( $slug ) {
+function ish_sector_default_imgs( $slug, $fallback = true ) {
 	$map = array(
 		'restaurant'   => array( '7808', '7741', '7756' ),
 		'koffiebar'    => array( '7709', '7830', '8334' ),
@@ -119,7 +119,10 @@ function ish_sector_default_imgs( $slug ) {
 		'foodtruck'    => array( '7741', '7830', '7562' ),
 	);
 	$base = preg_replace( '/-\d+$/', '', $slug ); // Translated copies (restaurant-2, …).
-	return isset( $map[ $base ] ) ? $map[ $base ] : array( '7684', '7830', '7756' );
+	if ( isset( $map[ $base ] ) ) {
+		return $map[ $base ];
+	}
+	return $fallback ? array( '7684', '7830', '7756' ) : array();
 }
 
 /**
@@ -183,14 +186,19 @@ function ish_sector_tile( $s, $big = true ) {
 	$thumb = '';
 	if ( $own ) {
 		$thumb = wp_get_attachment_image( $own, 'woocommerce_thumbnail', false, array( 'alt' => '', 'loading' => 'lazy' ) );
+	} elseif ( ish_sector_default_imgs( $s->slug, false ) ) {
+		// Cut-out photos (no background) look best on the coloured tiles.
+		foreach ( ish_sector_default_imgs( $s->slug ) as $f ) {
+			$thumb .= '<img src="' . esc_url( ish_default_img( $f . '.webp' ) ) . '" alt="" loading="lazy" width="120" height="120">';
+		}
 	} else {
 		foreach ( $d['imgs'] as $img ) {
 			$thumb .= wp_get_attachment_image( $img, 'woocommerce_thumbnail', false, array( 'alt' => '', 'loading' => 'lazy' ) );
 		}
-	}
-	if ( '' === $thumb ) {
-		foreach ( ish_sector_default_imgs( $s->slug ) as $f ) {
-			$thumb .= '<img src="' . esc_url( ish_default_img( $f . '.webp' ) ) . '" alt="" loading="lazy" width="120" height="120">';
+		if ( '' === $thumb ) {
+			foreach ( ish_sector_default_imgs( $s->slug ) as $f ) {
+				$thumb .= '<img src="' . esc_url( ish_default_img( $f . '.webp' ) ) . '" alt="" loading="lazy" width="120" height="120">';
+			}
 		}
 	}
 	if ( ! $big ) {
