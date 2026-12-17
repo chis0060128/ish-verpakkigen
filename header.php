@@ -75,14 +75,16 @@ $woo = class_exists( 'WooCommerce' );
 			<?php endif; ?>
 			<div class="lks" id="nav-links">
 				<?php
-				wp_nav_menu(
+				if ( ! function_exists( 'ish_category_nav' ) || ! ish_category_nav() ) {
+					wp_nav_menu(
 					array(
 						'theme_location' => 'primary',
 						'container'      => false,
 						'depth'          => 1,
-						'fallback_cb'    => function_exists( 'ish_primary_fallback' ) ? 'ish_primary_fallback' : false,
+						'fallback_cb'    => false,
 					)
-				);
+					);
+				}
 				?>
 			</div>
 			<?php if ( get_page_by_path( 'bedrukken-met-logo' ) ) : ?>
